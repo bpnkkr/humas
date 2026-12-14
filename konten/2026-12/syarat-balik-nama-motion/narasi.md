@@ -289,11 +289,19 @@ Lewat jalur resmi, tanpa calo.
 Cek Instagram @kantahkabkuburaya.
 ```
 
+**Wajib bila klip cadangan S13a-alt dipakai** — ganti entri 18 dengan:
+```
+18
+00:00:40,500 --> 00:00:41,650
+Lewat jalur resmi.
+```
+Teks layar adegan 13 tetap memuat "tanpa calo"; bila Humas menolak pesan itu, video juga harus diubah atas persetujuan Humas.
+
 ---
 
 ## 9. Butir PERLU DICEK
 
-1. **Cek ulang terbatas revisi sinkron (pemeriksa-regulasi):** dua penghapusan kata di §1a, yaitu "di" (S02) dan "fotokopi" (S08d). Pastikan juga frasa wajib tetap utuh dan kata "lengkap" tidak muncul. Kata-kata lain sama dengan versi yang lolos cek fakta 14-12-2026.
+1. **Cek ulang revisi sinkron — SELESAI (LAYAK LANJUT, `cek-fakta.md` §"Cek ulang narasi (sinkron per segmen)").** Syarat: kata "Fotokopi" di kartu layar 8d tidak boleh dihapus. Catatan lama: dua penghapusan kata di §1a, yaitu "di" (S02) dan "fotokopi" (S08d). Pastikan juga frasa wajib tetap utuh dan kata "lengkap" tidak muncul. Kata-kata lain sama dengan versi yang lolos cek fakta 14-12-2026.
 2. **Sapaan "Halo Sobat ATR/BPN Kubu Raya": SELESAI, bukan lagi PERLU DICEK.** Keputusan final Humas 14-12-2026: sapaan cukup di caption dan tidak masuk VO.
 3. **Sinkron VO–video: SELESAI.** Video tidak diubah, VO disusun ulang per segmen (§2). Usulan pergeseran `SCENES` adegan 12–13 dibatalkan.
 4. **Durasi klip TTS (produksi):** ukur tiap klip terhadap "Durasi maks klip" §2. S08f paling rapat (sisa ±0,03 dtk), lalu S13a (±0,06), S04, S08c, S12, dan S08d. Bila ada klip yang tetap melewati batas pada kecepatan wajar, laporkan ke Koordinator. Jangan memotong kata sendiri.

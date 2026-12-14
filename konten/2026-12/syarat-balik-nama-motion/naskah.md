@@ -35,7 +35,7 @@
 - Akhir trek dipotong pada ketukan supaya video enak diputar ulang (loop).
 
 ### Aturan voice over (opsional)
-- Bila VO direkam (suara petugas Humas atau TTS), **isinya sama persis dengan teks layar di kolom "Teks layar"**, dibaca berurutan, tanpa tambahan kata. Tanda "&" dibaca "dan"; tanda "→" dan "·" tidak dibaca (jeda saja). Teks layar tidak lagi memakai "=" di kalimat utama (adegan 6 kini "AJB jadi dasar balik nama").
+- **Naskah VO yang disetujui adalah `narasi.md`** (lolos cek fakta, bagian "Cek fakta narasi suara" di `cek-fakta.md`, 14-12-2026). VO boleh meringkas teks layar dan menambah kata penghubung, asalkan tidak menambah klaim dan tetap mengucapkan: "bila tercantum di sertipikat", "sesuai ketentuan", "Persyaratan umum lain? Tanyakan di loket", "Syaratnya beda", dan rumusan "Tanyakan PPAT Anda, atau loket Kantor Pertanahan Kabupaten Kubu Raya". Aturan lama "sama persis dengan teks layar" tidak berlaku lagi.
 - Catatan sumber kecil, label "CONTOH", label "LANGKAH 1", label kartu (Penjual/Pembeli, Jual Beli/Waris/Hibah), dan teks kecil kepanjangan PPAT **tidak** dibaca.
 - Bila VO tidak dipakai, video tetap utuh hanya dengan teks layar dan musik.
 
@@ -70,7 +70,7 @@ Total: **0:00–0:45** (13 adegan). Kolom "Teks layar" adalah teks yang tampil (
 
 ## Teks layar berurutan (untuk desainer dan, bila dipakai, naskah VO)
 
-> Bila VO dipakai, rekam persis teks di bawah ini (tanpa catatan sumber, kepanjangan kecil, label kartu, dan label "CONTOH"). "&" dibaca "dan"; tanda kurung dibaca sebagai jeda.
+> Daftar ini untuk desainer (teks layar). **Untuk VO, jangan rekam dari daftar ini — gunakan `narasi.md`.**
 
 1. Baru beli tanah?
 2. Nama di sertipikat sudah ganti?

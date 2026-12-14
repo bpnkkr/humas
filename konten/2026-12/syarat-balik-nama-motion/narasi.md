@@ -11,7 +11,7 @@
 
 ### Sapaan "Halo Sobat ATR/BPN Kubu Raya" tidak dimuat di VO
 - Sapaan dibaca "Halo Sobat a-te-er be-pe-en Kubu Raya", setara ±8 kata, jadi butuh **±3,2 detik**.
-- Bagian 0–3 detik wajib berisi hook. Sesudah hook pun tidak ada celah: bahkan setelah VO dipadatkan, narasi sudah memakai ±44,2 dari 45 detik pada tempo 2,6 kata/detik (lihat §3). Menambah 3,2 detik berarti membuang isi faktual (mis. butir berkas) atau melewati batas 45 detik.
+- Bagian 0–3 detik wajib berisi hook. Sesudah hook pun tidak ada celah: bahkan setelah VO dipadatkan, narasi sudah memakai ±44,05 dari 45 detik pada tempo 2,6 kata/detik (lihat §2). Menambah 3,2 detik berarti membuang isi faktual (mis. butir berkas) atau melewati batas 45 detik.
 - **Saran:** sapaan tetap di **caption** sebagai pembuka ("Halo #SobATRBPN Kubu Raya,"), sesuai catatan editor-akhir di `naskah.md`. Sapaan pendek "Sobat" juga tidak dipakai di isi karena tidak ada waktu tersisa.
 
 ### VO tidak membacakan seluruh teks layar
@@ -19,7 +19,7 @@ Bila seluruh teks layar dibacakan (114 kata, ±133 kata setara bila singkatan di
 
 | Adegan | Teks layar | VO | Alasan |
 |---|---|---|---|
-| 3 | "…catat pemilik baru di sertipikat" | "…mencatat pemilik baru." | "sertipikat" sudah diucapkan di hook. Kata "atau" ditambahkan sebagai penghubung. |
+| 3 | "…catat pemilik baru di sertipikat" | "…mencatat pemilik baru." | "sertipikat" sudah diucapkan di hook. Kata "atau" bukan tambahan: sudah ada di rumusan carousel yang lolos cek fakta (CF-R1). |
 | 6 | "AJB jadi dasar balik nama" | "AJB inilah dasar balik nama." | Rumusan asli carousel yang lolos cek fakta (CF-4). Maknanya sama. |
 | 8a | "Sertipikat asli · AJB dari PPAT" | "sertipikat asli dan AJB" | "di hadapan PPAT" sudah diucapkan di adegan 5. Kartu tetap menampilkan "dari PPAT". |
 | 8e | "Bukti bayar BPHTB · Bukti bayar PPh (sesuai ketentuan)" | "bukti bayar BPHTB, dan PPh sesuai ketentuan" | "Bukti bayar" kedua dilesapkan. Kualifikasi "sesuai ketentuan" **tetap diucapkan**. |
@@ -30,7 +30,7 @@ Bila seluruh teks layar dibacakan (114 kata, ±133 kata setara bila singkatan di
 
 Bagian yang tidak dibaca: catatan sumber, label "CONTOH", "LANGKAH 1", label kartu (Penjual/Pembeli, Jual Beli/Waris/Hibah), tagline.
 
-> **Perhatian (PERLU DICEK):** `naskah.md` §"Aturan voice over" masih berbunyi "isinya sama persis dengan teks layar … tanpa tambahan kata". Narasi ini sengaja menyimpang dari aturan tersebut atas arahan koordinator: ada kata penghubung (atau, dan, inilah, cek) dan sebagian teks tidak dibaca. Sesuai alur standar langkah 5, `narasi.md` perlu diperiksa **pemeriksa-regulasi** sebelum direkam, dan aturan VO di `naskah.md` perlu diperbarui.
+> **Status:** sudah diperiksa **pemeriksa-regulasi** (bagian "Cek fakta narasi suara" di `cek-fakta.md`, 14-12-2026): LAYAK LANJUT. Aturan VO di `naskah.md` sudah diperbarui — `narasi.md` adalah satu-satunya naskah VO yang disetujui.
 
 ---
 
@@ -131,7 +131,7 @@ sertipikat asli, dan a je be;
 fotokopi ka te pe penjual dan pembeli;
 izin pemindahan hak, bila tercantum di sertipikat;
 fotokopi es pe pe te, pe be be, tahun berjalan;
-bukti bayar be pe ha te be, dan pe pe ha, sesuai ketentuan.
+bukti bayar be pe ha te be, dan pe pe ha sesuai ketentuan.
 Persyaratan umum lain? Tanyakan di loket.
 Waris atau hibah? Syaratnya beda.
 A je be di pe pe a te, siapkan berkas, jalur resmi.
@@ -262,7 +262,7 @@ Cek Instagram @kantahkabkuburaya.
 
 ## 9. Butir PERLU DICEK
 
-1. **Narasi belum diperiksa pemeriksa-regulasi.** Narasi menyimpang dari aturan VO `naskah.md` ("sama persis, tanpa tambahan kata"): ada penghubung "atau", "dan", "inilah", "cek", dan ada teks yang tidak dibaca (§1). Klaim baru tidak ada, tetapi tetap periksa ulang (langkah 5) dan perbarui aturan VO di `naskah.md`.
+1. **Cek fakta narasi — SELESAI.** Sudah diperiksa pemeriksa-regulasi (LAYAK LANJUT); aturan VO di `naskah.md` sudah diperbarui.
 2. **"Tanpa calo" (adegan 13a):** pesan waspada di `layanan-dan-regulasi.md` masih BELUM (CF-R7). Konfirmasi Humas. VO ikut mengucapkannya.
 3. **Siapa yang mengajukan pendaftaran:** VO netral ("Tanyakan PPAT Anda, atau loket…"). Konfirmasi tetap ke seksi teknis pendaftaran.
 4. **Kebaruan syarat** (Buku Pintar 2010, layanan elektronik) dan penerapan persyaratan umum untuk jual beli: seksi teknis.
@@ -270,5 +270,5 @@ Cek Instagram @kantahkabkuburaya.
 6. **Sinkron akhir (adegan 12–13) mendahului visual ≤1,35 dtk.** Terima apa adanya, atau setujui pergeseran timecode adegan 12–13 ±1 dtk (§2).
 7. **Lisensi TTS / persetujuan pengisi suara** dan label konten AI per platform (Humas).
 8. **Dukungan SRT per platform** saat unggah (editor-akhir).
-9. **Uji baca stopwatch:** durasi di §2 adalah perkiraan. Bila rekaman melewati 44,2 dtk, pangkas jeda `//` lebih dulu, bukan isi.
+9. **Uji baca stopwatch:** durasi di §2 adalah perkiraan. Bila rekaman melewati 44,05 dtk, pangkas jeda `//` lebih dulu, bukan isi.
 10. Butir sebelumnya tetap berlaku: lisensi musik/SFX untuk keempat platform, identitas visual `[ISI]`, tanggal tayang.

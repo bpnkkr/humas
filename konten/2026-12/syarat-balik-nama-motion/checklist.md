@@ -53,3 +53,12 @@ Selesai (tidak lagi PERLU DICEK):
 - [ ] Uji tonton di ponsel tanpa suara dengan UI platform menyala.
 
 - [x] Gaya v2 (14-12-2026): mengikuti video referensi Humas — ilustrasi poster/paper-cut, tekstur kain, judul slab krem; teks layar & timecode tidak berubah; zona aman dicek ±55 frame. MP4 ±42,5 MB (bisa diperkecil dengan render CRF 22 bila perlu).
+
+## Narasi suara (VO) — 14-12-2026
+- [x] Naskah VO `narasi.md` lolos cek fakta (LAYAK LANJUT); aturan VO di `naskah.md` diperbarui.
+- [ ] Rekaman VO — metode dipilih Humas: suara AI Google Cloud Text-to-Speech. Menunggu kunci API di pengaturan lingkungan.
+- [ ] Label konten AI/suara sintetis di Instagram, Facebook, TikTok, YouTube saat unggah + keterangan di caption — keputusan Humas/editor-akhir.
+- [ ] Lisensi TTS mengizinkan pemakaian instansi di medsos publik — Humas.
+- [ ] Pesan "tanpa calo" kini diucapkan (status pesan waspada masih BELUM) — konfirmasi Humas; take cadangan adegan 13 tanpa "tanpa calo" disiapkan.
+- [ ] Sinkron VO adegan 12–13 (±1 detik lebih awal dari visual) — terima atau geser timecode, keputusan Humas.
+- [ ] Unggah SRT/subtitle per platform.

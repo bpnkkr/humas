@@ -19,6 +19,9 @@ warna dan huruf sesuai identitas visual.
 - **Canva** — untuk motion sederhana yang mudah diedit Humas sendiri.
 - **Remotion** (skill `remotion:remotion-create`, render dengan `remotion:remotion-render`) — untuk infografis
   bergerak yang presisi atau seri dengan templat berulang. Simpan proyek di `motion/<judul-singkat>/`.
+- **Gaya poster vintage (disetujui Humas)** — skill proyek `motion-poster-vintage` (`.claude/skills/motion-poster-vintage/`):
+  baca SKILL.md-nya dan salin `templat-remotion/` ke `konten/YYYY-MM/<judul>/remotion/`. Ini gaya bawaan untuk
+  motion edukasi layanan 9:16 kecuali Humas meminta gaya lain. Tanpa logo kantor.
 
 ## Aturan
 Teks harus sama dengan naskah yang lolos cek fakta. Musik hanya dari pustaka berlisensi (Canva/YouTube Audio Library)

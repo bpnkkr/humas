@@ -1,0 +1,37 @@
+{
+  "name": "syarat-balik-nama-motion",
+  "version": "1.0.0",
+  "description": "Motion grafis 9:16 Syarat Balik Nama Sertipikat (Jual Beli) - Humas Kantah Kab. Kubu Raya",
+  "repository": {},
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "^4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.549",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "render": "remotion render SyaratBalikNama ../syarat-balik-nama-motion.mp4 --codec=h264 --crf=18 --browser-executable=/usr/bin/google-chrome",
+    "stills": "remotion still SyaratBalikNama ../pratinjau/00-pembuka.png --frame=0 --browser-executable=/usr/bin/google-chrome && remotion still SyaratBalikNama ../pratinjau/01-cover-adegan2.png --frame=78 --browser-executable=/usr/bin/google-chrome && remotion still SyaratBalikNama ../pratinjau/02-kartu-berkas-8b.png --frame=545 --browser-executable=/usr/bin/google-chrome && remotion still SyaratBalikNama ../pratinjau/03-kartu-berkas-8e.png --frame=785 --browser-executable=/usr/bin/google-chrome && remotion still SyaratBalikNama ../pratinjau/04-penutup.png --frame=1345 --browser-executable=/usr/bin/google-chrome && remotion still SyaratBalikNama ../pratinjau/05-cek-zona-aman-penutup.png --frame=1345 --props='{\"showSafeZone\":true}' --browser-executable=/usr/bin/google-chrome"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

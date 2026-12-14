@@ -4,9 +4,11 @@
 - **Dasar:** `konten/2026-12/syarat-balik-nama/naskah.md` dan `cek-fakta.md` (carousel, kesimpulan LAYAK LANJUT). Butir carousel dirujuk sebagai "CF-n" (tabel pertama) dan "CF-Rn" (pemeriksaan ulang).
 - **Rujukan lain:** `pengetahuan/standar-pelayanan.md` (BUKU PINTAR §I persyaratan umum, §II.1a, alur peralihan), `layanan-dan-regulasi.md`, `profil-kantor.md`, `identitas-visual.md`, `gaya-bahasa.md`, `spesifikasi-platform.md`, aturan tegas `CLAUDE.md`
 - **Sumber resmi daring:** tidak dipakai. Naskah ini tidak menambah klaim regulasi baru, jadi tidak perlu rujukan baru.
-- **Tanggal periksa:** 14 Desember 2026
+- **Tanggal periksa:** 14 Desember 2026 (pemeriksaan pertama dan pemeriksaan ulang)
 
-## A. Klaim faktual pada teks layar / VO
+## Pemeriksaan pertama
+
+### A. Klaim faktual pada teks layar / VO
 
 | No | Klaim (kutipan) | Adegan | Status | Rujukan | Saran |
 |---|---|---|---|---|---|
@@ -29,11 +31,11 @@
 | 17 | "Ragu soal berkas atau cara pengajuannya?" / "Tanyakan PPAT Anda atau loket Kantor Pertanahan Kabupaten Kubu Raya" | 11–12 | SESUAI | CF-R8; rumusan wajib `brief.md`; nama kantor sesuai `profil-kantor.md`. Siapa yang mengajukan tetap PERLU DICEK (CF-19), tetapi teks netral. | Seksi teknis pendaftaran (tidak memblokir). |
 | 18 | "Lewat jalur resmi, tanpa calo" + ikon "dilarang" di atas simbol perantara | 13 | PERLU DICEK | CF-R7; `layanan-dan-regulasi.md` "Pesan waspada" masih **BELUM** | Humas konfirmasi pesan waspada. Ikon tetap ramah dan tidak menyindir (`gaya-bahasa.md` §Larangan). |
 | 19 | "Info lengkap: IG @kantahkabkuburaya" | 13 | SESUAI | CF-25/CF-R9; `profil-kantor.md` §Kanal resmi untuk ajakan | Catatan untuk editor-akhir: walaupun tayang juga di TikTok, jangan "membetulkan" handle menjadi `@kantahkabkuburaya_`. Kanal ajakan di konten tetap IG saja. |
-| 20 | Tagline "Melayani, Profesional, Terpercaya"; logo dari brand kit | 1, 13 | SESUAI | CF-26; `profil-kantor.md`; `identitas-visual.md` (logo dari brand kit, tidak diubah) | Posisi logo & tagline masih `[ISI]` (lihat C-6). |
+| 20 | Tagline "Melayani, Profesional, Terpercaya"; logo dari brand kit | 1, 13 | SESUAI | CF-26; `profil-kantor.md`; `identitas-visual.md` (logo dari brand kit, tidak diubah) | Posisi logo & tagline masih `[ISI]` (lihat C6). |
 
 Tidak ada klaim faktual baru di luar carousel. Bagian yang sengaja dibuang (alur 4 langkah slide 5 dan catatan izin Kanwil/pusat) mengurangi butir PERLU DICEK (CF-18/CF-R12 tidak berlaku untuk video ini).
 
-## B. Aturan tegas `CLAUDE.md` dan brief
+### B. Aturan tegas `CLAUDE.md` dan brief
 
 | No | Butir | Adegan | Status | Rujukan | Saran |
 |---|---|---|---|---|---|
@@ -48,7 +50,7 @@ Tidak ada klaim faktual baru di luar carousel. Bagian yang sengaja dibuang (alur
 | B9 | Musik hanya bebas royalti/berlisensi | arahan musik | SESUAI (prinsip) / PERLU DICEK (penerapan) | `brief.md` | Satu master dipakai untuk **empat platform**. Pastikan lisensi trek berlaku lintas platform. Pustaka yang dikelola satu platform bisa jadi hanya berlisensi untuk platform itu, dan sebagian trek mewajibkan atribusi. Konfirmasi syarat tiap pustaka saat produksi (desainer-motion/editor-akhir). Bila ragu, pakai satu trek dari pustaka berlisensi Canva/kantor yang syaratnya jelas untuk semua platform. |
 | B10 | Sapaan "Halo Sobat ATR/BPN Kubu Raya" (pembuka caption/video) | — | Catatan gaya | `gaya-bahasa.md` §Sapaan | Tidak ada di video. Wajar, karena frame pertama harus hook. Pastikan sapaan ada di caption (editor-akhir). Tidak wajib. |
 
-## C. Durasi, zona aman, VO, dan visual
+### C. Durasi, zona aman, VO, dan visual
 
 | No | Butir | Adegan | Status | Rujukan | Saran |
 |---|---|---|---|---|---|
@@ -61,26 +63,41 @@ Tidak ada klaim faktual baru di luar carousel. Bagian yang sengaja dibuang (alur
 | C7 | Teks maks ±8 kata per kartu | 3, 10 | Catatan | Arahan internal naskah | Adegan 3 (9 kata) dan 10 (9 kata termasuk angka) sedikit melewati batas. Masih wajar. Tidak wajib. |
 | C8 | Tanggal tayang | brief | PERLU DICEK | Belum ditentukan | Humas. |
 
-## Kesimpulan: **PERLU REVISI** (satu revisi wajib, kecil)
+**Kesimpulan pemeriksaan pertama: PERLU REVISI** (satu revisi wajib: no. 14). Saran: rujukan butir di adegan 5, bacaan VO "=", perkiraan kata VO dan timecode, lisensi musik lintas platform, sapaan di caption.
 
-Tidak ada klaim baru, jangka waktu, biaya, nomor peraturan, data pribadi, atau wajah warga. Teks layar dan VO setia pada carousel yang sudah lolos. Satu masalah penyajian menghidupkan kembali temuan CF-13 (daftar berkas tersirat lengkap).
+---
 
-**Revisi wajib:**
-1. **Adegan 7–8f (no. 14):** hapus hitungan "BERKAS x/6" (atau jangan beri label berkas pada kartu 8f), dan ganti akhir 8f dari map "lengkap" + centang besar menjadi ikon map + loket/tanda tanya. Jangan ada kata "lengkap" di visual 8f.
+## Pemeriksaan ulang (naskah revisi)
 
-**Saran (tidak memblokir):**
-- Adegan 5: perbaiki rujukan "lihat butir 6" menjadi "butir 5".
-- VO adegan 6: baca "AJB jadi dasar balik nama".
-- Koreksi perkiraan kata VO (≈110 kata) dan longgarkan timecode adegan 8e, 10, 12 bila VO dipakai.
-- Pastikan lisensi musik/SFX berlaku untuk keempat platform (B9).
-- Sapaan "Halo #SobATRBPN," di caption.
+Fokus pada bagian yang berubah. Bagian lain (klaim no. 1–4, 7–13, 15–20; B1–B8; C2, C3) tidak berubah dan statusnya tetap seperti di atas.
 
-**Masih harus dikonfirmasi manusia (PERLU DICEK, warisan carousel dan tambahan):**
-1. Seksi teknis pendaftaran: siapa yang mengajukan pendaftaran jual beli (PPAT/elektronik/warga). Teks netral, tidak memblokir.
+| No | Bagian berubah (kutipan baru) | Adegan | Status | Rujukan | Catatan |
+|---|---|---|---|---|---|
+| U1 | Penanda berkas: "**tanpa label hitungan** (tidak ada 'BERKAS x/6' atau angka total)"; penanda kemajuan strip/titik tanpa angka; centang per dokumen | 7–8e | SESUAI | CF-13/CF-R4; §I | Revisi wajib no. 14 bagian (a) selesai. Judul adegan 7 juga tanpa angka jumlah berkas. |
+| U2 | Kartu 8f: "**Bukan kartu berkas, tetapi ajakan bertanya** … Ikon map terbuka di samping ikon loket dengan gelembung tanda tanya. **Tanpa centang**, tanpa label berkas, dan **tanpa kata 'lengkap'**" | 8f | SESUAI | CF-R4; §I | Revisi wajib no. 14 bagian (b) selesai. Daftar tidak lagi tersirat lengkap; visual selaras dengan "Tanyakan di loket". Penerapan persyaratan umum tetap PERLU DICEK (seksi teknis). |
+| U3 | Adegan 5: rujukan "lihat butir 5 'Kepanjangan PPAT'"; teks kecil tidak dibaca VO | 5 | SESUAI | Butir 5 daftar PERLU DICEK naskah | Saran no. 5 selesai. Kepanjangan PPAT tetap PERLU DICEK (Humas). |
+| U4 | Adegan 6 teks layar dan VO: "**AJB jadi dasar balik nama**" | 6 | SESUAI | CF-4 ("AJB inilah dasar balik nama") | Makna tidak berubah. Saran no. 6 selesai. Aturan VO kini konsisten ("&" = "dan"; "→" dan "·" tidak dibaca). |
+| U5 | Retiming: adegan 4 (2,5 dtk), 5 (2), 6 (2), 7 (1,5); 8e diperlonggar 3,5 dtk; 10 jadi 3,5 dtk; 12 jadi 4 dtk; 8f–13 bergeser | 4–13 | SESUAI | — | Timecode bersambung tanpa celah/tumpang tindih, total tetap 0:00–0:45. Tidak ada teks yang berubah karena retiming. Adegan 4 (6 kata dalam 2,5 dtk) agak rapat bila VO dipakai, tetapi sudah ditangani oleh aturan "animasi mengikuti rekaman VO" dan uji baca stopwatch. |
+| U6 | Hitungan VO "±114 kata"; rencana cadangan "buang adegan 11 bila uji baca melewati 45 detik" | VO | SESUAI | Hitungan per baris dicek ulang: 3+5+9+6+4+5+3+5+5+7+5+8+6+8+10+6+10+5+4 = 114 | Saran C4 selesai. Membuang adegan 11 tidak menghilangkan klaim faktual apa pun (adegan 12 tetap memuat rumusan wajib). |
+| U7 | 8e: "(sesuai ketentuan)" ≥ 32 px, disarankan ≥ 48 px; baris kedua masuk ±1,5 dtk setelah baris pertama | 8e | SESUAI | CF-R3 | Kualifikasi "sesuai ketentuan" tetap tampil. |
+| U8 | Lisensi musik dan SFX "**wajib berlaku untuk keempat platform**" (arahan musik, kebutuhan produksi, butir PERLU DICEK 8) | musik | SESUAI (prinsip) / PERLU DICEK (penerapan) | `brief.md` | Saran B9 selesai. Pemilihan trek tetap dicek desainer-motion/editor-akhir dan dicatat di `desain.md`. |
+| U9 | Catatan editor-akhir: sapaan "Halo #SobATRBPN," di caption; handle ajakan tetap IG walau tayang di TikTok | produksi | SESUAI | `gaya-bahasa.md` §Sapaan, §Tagar; `profil-kantor.md` | Saran B10 dan catatan no. 19 selesai. |
+| U10 | Durasi 45 detik: `brief.md` kini memuat "**Keputusan Humas (14-12-2026):** durasi 45 detik (versi panjang) disetujui meski melebihi panduan motion grafis infografis 15–30 detik" | semua | SESUAI | `brief.md`; `spesifikasi-platform.md` (Reels/TikTok edukasi 20–45 dtk; Shorts ≤ 60 dtk) | C1 tidak lagi PERLU DICEK. **Saran (tidak memblokir):** butir PERLU DICEK 7 di `naskah.md` masih berbunyi "Konfirmasi Humas" dan menawarkan versi ±40 detik. Perbarui menjadi "Diputuskan Humas 14-12-2026: 45 detik" agar tidak membingungkan desainer. |
+| U11 | Abu-abu netral (kartu Waris/Hibah, garis isi KTP) kini disebut di butir PERLU DICEK 6 | visual | PERLU DICEK | `identitas-visual.md` (`[ISI]`) | Catatan C6 sudah dimuat di naskah. Tetap menunggu Humas. |
+| U12 | Jangka waktu, biaya, nomor peraturan, data pribadi, wajah warga, kanal lain, klaim berlebihan pada teks/arahan baru | semua | SESUAI (tidak ada) | Aturan tegas `CLAUDE.md`; brief | Revisi tidak menambah klaim faktual baru. |
+
+## Kesimpulan akhir: **LAYAK LANJUT** (dengan catatan PERLU DICEK)
+
+- Revisi wajib no. 14 (penyajian daftar berkas, adegan 7–8f) sudah diterapkan dengan benar. Semua saran pemeriksaan pertama juga sudah diterapkan.
+- Tidak ada klaim SALAH, klaim baru, jangka waktu layanan, angka biaya, nomor peraturan, data pribadi, atau wajah warga. Kanal ajakan hanya IG. Zona aman sesuai `spesifikasi-platform.md`.
+- **Revisi wajib:** tidak ada.
+- **Saran kecil (tidak memblokir):** perbarui butir PERLU DICEK 7 di `naskah.md` agar mencerminkan keputusan Humas soal durasi (U10).
+
+**Masih harus dikonfirmasi manusia sebelum tayang:**
+1. Seksi teknis pendaftaran: siapa yang mengajukan pendaftaran jual beli (PPAT/elektronik/warga). Teks netral, tidak memblokir desain.
 2. Seksi teknis pendaftaran: kebaruan syarat (Buku Pintar 2010, layanan elektronik) dan penerapan persyaratan umum untuk jual beli.
 3. Humas: pesan "tanpa calo" (pesan waspada masih BELUM).
 4. Humas/Bapenda: kepanjangan PPAT (teks kecil opsional), BPHTB, PPh, SPPT PBB bila dimuat di caption.
-5. Humas: durasi 45 detik vs panduan motion grafis 15–30 detik.
-6. Humas: identitas visual yang masih `[ISI]` (warna pendamping, posisi logo & tagline, gaya ilustrasi).
-7. Desainer-motion/editor-akhir: lisensi musik lintas platform.
-8. Humas: tanggal tayang.
+5. Humas: identitas visual yang masih `[ISI]` (warna pendamping termasuk abu-abu netral, posisi logo & tagline, gaya ilustrasi).
+6. Desainer-motion/editor-akhir: lisensi musik dan SFX berlaku untuk keempat platform.
+7. Humas: tanggal tayang.

@@ -120,7 +120,8 @@ Yang sengaja **tidak** dipakai dari carousel: alur 4 langkah di kantor (slide 5)
 
 - **Tidak perlu syuting lapangan, narasumber, atau B-roll.** Seluruhnya animasi.
 - Aset: logo dan huruf dari brand kit Canva `kAFl3HHFylk`; ikon datar (rumah/tanah, sertipikat, akta, pena, map, kartu identitas, lembar pajak, kuitansi, loket, siluet orang, tanda dilarang, panah berputar). Semua ikon dokumen berlabel **CONTOH**.
-- Musik bebas royalti/berlisensi + SFX ringan; catat judul trek dan sumber lisensinya.
+- Musik bebas royalti/berlisensi + SFX ringan, dengan lisensi yang berlaku untuk keempat platform; catat judul trek dan sumber lisensinya.
+- Catatan untuk editor-akhir: sapaan "Halo #SobATRBPN," dimuat di caption, bukan di video (frame pertama adalah hook). Handle ajakan tetap IG @kantahkabkuburaya walaupun tayang di TikTok.
 - Opsional: rekaman VO (petugas Humas atau TTS) sesuai teks berurutan di atas.
 - Ekspor 1080×1920, 30 fps, MP4 (H.264). Satu master untuk keempat platform. Buat cover dari frame adegan 2.
 - Uji baca: tonton tanpa suara di ponsel dengan UI platform menyala untuk memastikan tidak ada teks tertutup.
@@ -134,7 +135,7 @@ Yang sengaja **tidak** dipakai dari carousel: alur 4 langkah di kantor (slide 5)
 3. **Kebaruan syarat.** Daftar berkas berasal dari Buku Pintar (dokumen 2010). Bila peralihan hak kini elektronik, syarat/prosedur bisa berbeda. **PERLU DICEK** ke seksi teknis.
 4. **Daftar berkas tidak menyiratkan lengkap.** Sudah diatasi (revisi): label hitungan "BERKAS x/6" dihapus, kartu 8f diperlakukan sebagai ajakan bertanya (bukan berkas), dan visual map "lengkap" + centang besar diganti ikon map + loket bertanda tanya. Penerapan persyaratan umum (formulir, fotokopi KK, surat kuasa) untuk jual beli tetap **PERLU DICEK** ke seksi teknis.
 5. **Kepanjangan PPAT (adegan 5, teks kecil opsional)** serta BPHTB, PPh, SPPT PBB (tidak ditampilkan di video). Dari pengetahuan umum, tidak tertulis di `pengetahuan/`. Risiko rendah. **PERLU DICEK** (Humas/Bapenda).
-6. **Identitas visual belum lengkap.** Di `identitas-visual.md` masih `[ISI]`: warna pendamping (hex), posisi logo & tagline, templat Canva, gaya ilustrasi. Naskah ini memakai biru `#1800AD` + putih dan ikon datar sebagai usulan. **PERLU DICEK** oleh Humas.
+6. **Identitas visual belum lengkap.** Di `identitas-visual.md` masih `[ISI]`: warna pendamping (hex), posisi logo & tagline, templat Canva, gaya ilustrasi. Naskah ini memakai biru `#1800AD` + putih dan ikon datar sebagai usulan, ditambah abu-abu netral (kartu Waris/Hibah, garis isi KTP) yang juga perlu disetujui. **PERLU DICEK** oleh Humas.
 7. **Durasi.** `spesifikasi-platform.md` menyebut motion grafis infografis 15–30 detik, sedangkan brief meminta 30–45 detik. Naskah mengikuti brief (±45 detik; Reels/TikTok edukasi 20–45 detik). Bila Humas ingin versi pendek, adegan 9 dan 11 bisa dibuang (±40 detik). Konfirmasi Humas.
-8. **Lisensi musik.** Ketersediaan dan syarat lisensi trek di masing-masing pustaka (Canva, YouTube Audio Library, Meta Sound Collection, TikTok Commercial Music Library) perlu dicek saat produksi. **PERLU DICEK** (desainer-motion/editor-akhir).
+8. **Lisensi musik dan SFX lintas platform.** Satu master tayang di Instagram, TikTok, Facebook, dan YouTube, jadi lisensi trek dan SFX **harus berlaku untuk keempat platform**. Pustaka milik satu platform (mis. YouTube Audio Library, Meta Sound Collection, TikTok Commercial Music Library) bisa jadi hanya berlisensi untuk platform itu, dan sebagian trek mewajibkan atribusi. Pilih trek yang syaratnya jelas untuk semua platform dan catat lisensinya di `desain.md`. **PERLU DICEK** (desainer-motion/editor-akhir).
 9. **Tanggal tayang.** Belum ditentukan di brief. **PERLU DICEK** (Humas).

@@ -32,5 +32,5 @@ Saran visual: foto gedung kantor (dari Humas).
 
 **Slide 7 — Ajakan**
 Judul: Simpan & Bagikan
-Isi: Simpan postingan ini dan bagikan ke keluarga. Info: [ISI kontak resmi dari profil-kantor.md]
+Isi: Simpan postingan ini dan bagikan ke keluarga. Info lengkap: IG @kantahkabkuburaya
 Saran visual: logo kantor + akun media sosial.

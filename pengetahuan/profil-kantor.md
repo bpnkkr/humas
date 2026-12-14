@@ -6,19 +6,20 @@
 |---|---|
 | Nama resmi | Kantor Pertanahan Kabupaten Kubu Raya |
 | Instansi induk | Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional (ATR/BPN), Kantor Wilayah BPN Provinsi Kalimantan Barat |
-| Alamat | Jl. Adisucipto KM 13,5, Desa Arang Limbung, Kec. Sungai Raya, Kabupaten Kubu Raya, Kalimantan Barat — *dari dokumen Ombudsman; KONFIRMASI ejaan & kode pos* |
-| Jam layanan loket | [ISI] |
-| Layanan akhir pekan / jemput bola | [ISI] |
-| Telepon / WhatsApp pengaduan | [ISI] |
+| Alamat | Jl. Adi Sucipto Km. 13,5 No. 83, Arang Limbung, Kec. Sungai Raya, Kabupaten Kubu Raya, Kalimantan Barat 78391 |
+| Jam layanan loket | 08.00–15.00 WIB |
+| Layanan akhir pekan / jemput bola | PELATARAN (Pelayanan Pertanahan Akhir Pekan) — Sabtu & Minggu, 08.00–12.00 WIB |
+| Telepon / WhatsApp | Hotline: +62 896-1557-0005 · Pengaduan: 0811-1068-0000 |
 | Email | [ISI] |
-| Instagram | [ISI] |
-| TikTok | [ISI] |
-| Facebook | [ISI] |
-| YouTube | [ISI] |
-| Situs web | [ISI] |
-| Kepala Kantor (nama & gelar resmi) | Aklis Indriyatno — *dari berita Ombudsman Kalbar 31 Agu 2026; KONFIRMASI ejaan & gelar* |
+| Instagram | @kantahkabkuburaya |
+| TikTok | @kantahkabkuburaya_ |
+| Facebook | Kantah Kab Kubu Raya |
+| YouTube | @kantahkabkuburaya |
+| Situs web | https://kab-kuburaya.atrbpn.go.id/ |
+| Kepala Kantor (nama & gelar resmi) | M. Husin, S.E., QRMP. |
 | Wilayah kerja | Kabupaten Kubu Raya — daftar kecamatan: [ISI] |
-| Brand kit Canva | Ada 1 brand kit di akun Canva (id `kAFl3HHFylk`) — KONFIRMASI apakah milik kantor |
+| Brand kit Canva | Milik kantor (id `kAFl3HHFylk`) — wajib dipakai untuk semua desain |
 
 ## Kanal resmi untuk ajakan di konten
-[ISI — mis. "Datang ke loket", "WhatsApp pengaduan", "aplikasi Sentuh Tanahku"]
+Hanya **Instagram @kantahkabkuburaya** yang dicantumkan sebagai kanal ajakan di konten
+(mis. "Info lengkap: IG @kantahkabkuburaya"). Kanal lain (hotline, pengaduan, situs) hanya bila Humas memintanya di brief.

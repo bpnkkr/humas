@@ -4,13 +4,13 @@
 
 | Butir | Isi |
 |---|---|
-| Warna utama (hex) | [ISI] |
+| Warna utama | Biru — kode hex persis ikuti brand kit Canva kantor; [ISI kode hex bila ada] |
 | Warna pendamping (hex) | [ISI] |
-| Huruf judul | [ISI] |
-| Huruf isi | [ISI] |
-| Logo yang dipakai | [ISI — unggah berkas logo resmi ke Canva / folder `aset/`] |
+| Huruf judul | Ikuti brand kit Canva kantor |
+| Huruf isi | Ikuti brand kit Canva kantor |
+| Logo yang dipakai | Logo dari brand kit Canva kantor (jangan diambil dari internet) |
 | Posisi logo & tagline | [ISI] |
-| Brand kit Canva (nama) | [ISI] |
+| Brand kit Canva | Milik kantor, id `kAFl3HHFylk` — sumber utama warna, huruf, logo |
 | Templat Canva yang sudah ada | [ISI] |
 
 ## Aturan tetap

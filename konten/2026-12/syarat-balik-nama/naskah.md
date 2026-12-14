@@ -77,7 +77,7 @@ AJB inilah dasar balik nama.
 3. Pencatatan & penerbitan
 4. Penyerahan
 
-**Arahan visual:** Diagram alur 4 langkah horizontal/zig-zag dengan ikon (loket, kasir/kuitansi, stempel/komputer, tangan menerima map). Tanpa keterangan waktu atau angka biaya. Opsional catatan kecil: "Untuk kasus tertentu diperlukan izin dari Kanwil/pusat bila diperlukan." (ditaruh terpisah dari daftar berkas agar tidak tertukar dengan "izin pemindahan hak" di slide 4)
+**Arahan visual:** Diagram alur 4 langkah horizontal/zig-zag dengan ikon (loket, kasir/kuitansi, stempel/komputer, tangan menerima map). Tanpa keterangan waktu atau angka biaya. Opsional catatan kecil: "Untuk kasus tertentu, ada tahap izin dari Kanwil/pusat bila diperlukan." (ditaruh terpisah dari daftar berkas agar tidak tertukar dengan "izin pemindahan hak" di slide 4)
 
 ---
 
@@ -105,13 +105,13 @@ Tanyakan ke loket pelayanan sebelum menyiapkan berkas.
 ---
 
 ## Slide 8 — Ajakan & kontak
-**Judul:** Urus Sendiri, Tanpa Calo
+**Judul:** Lewat Jalur Resmi, Tanpa Calo
 
 **Teks layar:**
-Datang langsung ke loket resmi Kantor Pertanahan Kabupaten Kubu Raya.
+Ragu soal berkas atau cara pengajuannya? Tanyakan PPAT Anda atau loket Kantor Pertanahan Kabupaten Kubu Raya.
 Info lengkap: IG @kantahkabkuburaya
 
-**Arahan visual:** Ilustrasi warga (tanpa wajah jelas) di depan loket resmi; ikon "dilarang" kecil di atas simbol calo/perantara (gaya ramah, tidak menyindir). Logo kantor dan tagline "Melayani, Profesional, Terpercaya". Handle IG dicetak besar di bawah.
+**Arahan visual:** Ilustrasi warga (tanpa wajah jelas) berkonsultasi di loket resmi; ikon "dilarang" kecil di atas simbol calo/perantara (gaya ramah, tidak menyindir). Logo kantor dan tagline "Melayani, Profesional, Terpercaya". Handle IG dicetak besar di bawah.
 
 ---
 
@@ -126,29 +126,29 @@ Langkah awalnya: jual beli dibuat dalam Akta Jual Beli (AJB) di hadapan PPAT (Pe
 - AJB dari PPAT
 - Fotokopi KTP penjual dan pembeli
 - Izin pemindahan hak, bila tercantum di sertipikat
-- SPPT PBB
+- Fotokopi SPPT PBB tahun berjalan
 - Bukti pembayaran BPHTB
-- Bukti pembayaran PPh
+- Bukti pembayaran PPh (sesuai ketentuan)
+- Persyaratan umum (formulir, fotokopi KK, dan lainnya): tanyakan di loket
 
 Di Kantor Pertanahan Kabupaten Kubu Raya, alurnya: loket pelayanan, loket pembayaran, pencatatan dan penerbitan, lalu penyerahan.
 
 Untuk balik nama karena waris atau hibah, syaratnya berbeda. Silakan tanyakan ke loket pelayanan kami.
 
-Urus sendiri di loket resmi, tanpa calo. Info lengkap: IG @kantahkabkuburaya
+Lewat jalur resmi, tanpa calo. Ragu soal berkas atau cara pengajuannya? Tanyakan PPAT Anda atau loket Kantor Pertanahan Kabupaten Kubu Raya. Info lengkap: IG @kantahkabkuburaya
 
 Sumber persyaratan: Buku Pintar Pelayanan Kantah Kubu Raya.
 
-#SobATRBPN #KubuRaya #pertanahan #sertifikatelektronik
-
-*(Tagar #sertifikatelektronik opsional; pakai hanya bila butir PERLU DICEK no. 2 terkonfirmasi.)*
+#SobATRBPN #KubuRaya #pertanahan
 
 ---
 
 ## Butir PERLU DICEK
 
-1. **Pesan "urus sendiri, tanpa calo" (slide 8, caption)** — di `layanan-dan-regulasi.md` pesan waspada ini masih berstatus BELUM. Diminta brief, tetapi tetap **PERLU DICEK** (konfirmasi Humas).
-2. **Kebaruan prosedur (slide 5, caption)** — alur dan syarat berasal dari Buku Pintar (Perkaban 1/2010). Bila peralihan hak kini berjalan elektronik dan/atau hasilnya sertipikat elektronik, alur "pencatatan & penerbitan → penyerahan" dan cara pengajuan (langsung oleh warga atau melalui PPAT) bisa berbeda. **PERLU DICEK** ke seksi teknis.
-3. **Izin tambahan (slide 5, catatan opsional)** — Buku Pintar menyebut "izin Kanwil/pusat bila perlu" di alur peralihan; naskah hanya menyebut "untuk kasus tertentu" tanpa merinci. Kapan izin ini diperlukan **PERLU DICEK** bila ingin dirinci.
-4. **Persyaratan umum tambahan** — Buku Pintar mencantumkan persyaratan umum untuk "hampir semua layanan" (formulir permohonan bermeterai, surat kuasa bila dikuasakan, fotokopi KK, pencocokan fotokopi dengan asli oleh petugas). Naskah tidak mencantumkannya karena tidak ada di butir II.1a dan brief; apakah perlu ditambahkan **PERLU DICEK**.
-5. **Kepanjangan SPPT PBB, BPHTB, PPh (slide 4)** — dari pengetahuan umum, tidak tertulis di `pengetahuan/`. Risiko rendah, tetapi **PERLU DICEK** oleh pemeriksa-regulasi.
-6. **Tanggal tayang** — belum ditentukan di brief (**PERLU DICEK**, ditentukan Humas).
+1. **Siapa yang mengajukan pendaftaran (slide 7, 8, caption) — PRIORITAS** — apakah berkas jual beli diajukan warga langsung ke loket atau disampaikan oleh PPAT (atau secara elektronik). Teks sudah dinetralkan ("Ikuti jalur resmi", "Tanyakan PPAT Anda atau loket Kantor Pertanahan"); sesuaikan setelah konfirmasi seksi teknis pendaftaran. **PERLU DICEK**.
+2. **Pesan "tanpa calo" (slide 8, caption)** — di `layanan-dan-regulasi.md` pesan waspada ini masih berstatus BELUM. **PERLU DICEK** (konfirmasi Humas).
+3. **Kebaruan prosedur (slide 5, caption)** — alur dan syarat berasal dari Buku Pintar (dokumen 2010). Bila peralihan hak kini elektronik dan/atau hasilnya sertipikat elektronik, alur "pencatatan & penerbitan → penyerahan" bisa berbeda. **PERLU DICEK** ke seksi teknis.
+4. **Izin Kanwil/pusat (slide 5, catatan opsional)** — Buku Pintar menyebut "izin Kanwil/pusat bila perlu"; kasusnya tidak dirinci. **PERLU DICEK** bila ingin dirinci.
+5. **Persyaratan umum (slide 4, caption)** — kini hanya disebut ringkas "tanyakan di loket". Apakah formulir, fotokopi KK, surat kuasa berlaku untuk jual beli **PERLU DICEK** ke seksi teknis.
+6. **Kepanjangan PPAT, SPPT PBB, BPHTB, PPh (slide 3, 4, caption)** — dari pengetahuan umum, tidak tertulis di `pengetahuan/`. Risiko rendah, **PERLU DICEK** (Humas/Bapenda).
+7. **Tanggal tayang** — belum ditentukan di brief (**PERLU DICEK**, ditentukan Humas).

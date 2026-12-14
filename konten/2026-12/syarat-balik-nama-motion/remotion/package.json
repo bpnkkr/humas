@@ -1,7 +1,7 @@
 {
-  "name": "remotion",
+  "name": "syarat-balik-nama-motion",
   "version": "1.0.0",
-  "description": "My Remotion video",
+  "description": "Motion grafis 9:16 Syarat Balik Nama Sertipikat (Jual Beli) - Humas Kantah Kab. Kubu Raya",
   "repository": {},
   "license": "UNLICENSED",
   "engines": {
@@ -27,7 +27,9 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "render": "remotion render SyaratBalikNama ../syarat-balik-nama-motion.mp4 --codec=h264 --crf=18",
+    "stills": "remotion still SyaratBalikNama ../pratinjau/01-cover-adegan2.png --frame=78 && remotion still SyaratBalikNama ../pratinjau/02-kartu-berkas-8b.png --frame=545 && remotion still SyaratBalikNama ../pratinjau/03-kartu-berkas-8e.png --frame=785 && remotion still SyaratBalikNama ../pratinjau/04-penutup.png --frame=1345"
   },
   "allowScripts": {
     "esbuild": false

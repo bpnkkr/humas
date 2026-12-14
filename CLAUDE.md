@@ -37,6 +37,8 @@ Panggil agen yang saling bebas secara paralel (mis. desainer grafis dan motion).
   persetujuan eksplisit Humas untuk unggahan tersebut, di pesan yang sama atau sesudahnya.
 - **Data kantor yang belum diisi:** bila sebuah berkas `pengetahuan/` masih memuat `[ISI]` untuk data yang dibutuhkan,
   beri tahu Humas apa yang kosong; jangan menebak.
+- **Tanpa jangka waktu layanan:** konten tidak menyebut lama proses layanan (mis. "5 hari", "1 hari selesai"),
+  kecuali Humas memintanya secara eksplisit di brief. Data waktu di `standar-pelayanan.md` hanya untuk pengetahuan internal.
 - **Netral:** tidak memuat konten politik praktis, promosi pihak swasta, atau janji layanan di luar ketentuan.
 
 ## Basis pengetahuan (`pengetahuan/`)

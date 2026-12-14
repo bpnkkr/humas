@@ -1,0 +1,45 @@
+# Checklist Siap Unggah: Motion Grafis 9:16 "Syarat Balik Nama Sertipikat karena Jual Beli"
+
+- **Platform:** Instagram Reels, TikTok, Facebook Reels, YouTube Shorts. Satu master 1080×1920 (9:16), ±45 detik
+- **Berkas paket:** `brief.md`, `naskah.md`, `cek-fakta.md`, `desain.md` (sedang dibuat), `caption.md`, `checklist.md`
+- **Tanggal periksa editor:** 14 Desember 2026
+
+| Butir | Status |
+|---|---|
+| Cek fakta: kesimpulan LOLOS / LOLOS DENGAN CATATAN | [x] `cek-fakta.md`: **LAYAK LANJUT** (dengan catatan PERLU DICEK), setara LOLOS DENGAN CATATAN |
+| Semua koreksi SALAH sudah diterapkan | [x] Naskah: satu temuan SALAH (no. 14, penyajian daftar berkas "BERKAS x/6" + map "lengkap" bercentang) sudah diterapkan (pemeriksaan ulang U1–U2). Semua saran juga diterapkan (U3–U10). Caption tidak memuat hitungan berkas atau kata "lengkap" untuk daftar berkas. [ ] Penerapan di desain: lihat `desain.md` (tanpa label "BERKAS x/6", kartu 8f tanpa centang/"lengkap") |
+| Butir PERLU DICEK sudah dikonfirmasi oleh (nama/seksi) | [ ] **Belum**: 7 butir terbuka, lihat daftar di bawah |
+| Tanpa data pribadi warga (teks, desain, foto) | [x] Naskah, subtitle, dan caption: tidak ada NIK, nomor sertipikat/NIB, nomor berkas, alamat persil, atau nama warga. [ ] Desain: lihat `desain.md` (dokumen ilustrasi berlabel "CONTOH", KTP tanpa foto/nama/nomor, tanpa barcode) |
+| Izin tampil untuk orang yang dapat dikenali di foto/video | [x] Tidak ada syuting/foto orang; warga digambarkan sebagai siluet tanpa wajah (arahan naskah). Bila VO petugas Humas dipakai, nama pengisi suara tidak ditampilkan tanpa persetujuannya. [ ] Pastikan di desain: lihat `desain.md` |
+| Logo & warna sesuai identitas visual | [ ] Lihat `desain.md` (wajib brand kit `kAFl3HHFylk`, biru `#1800AD` + putih, logo tidak diubah). Catatan: warna pendamping, posisi logo & tagline di `identitas-visual.md` masih `[ISI]` (PERLU DICEK no. 5) |
+| Ukuran & area aman sesuai platform | [ ] Lihat `desain.md` (target 1080×1920, 30 fps, MP4 H.264; atas 0–250 px dan bawah 1570–1920 px bebas teks; cover dari adegan 2) |
+| Durasi | [ ] Lihat `desain.md` (target 0:00–0:45). Keputusan durasi **sudah final**: 45 detik disetujui Humas 14-12-2026 (`brief.md`); masih dalam panduan Reels/TikTok edukasi 20–45 detik dan Shorts ≤ 60 detik |
+| Audio (musik/SFX/VO) | [ ] Lihat `desain.md` (trek bebas royalti/berlisensi untuk keempat platform, judul trek + sumber lisensi tercatat; bila VO dipakai, isi sama persis dengan teks layar). Terkait PERLU DICEK no. 6 |
+| Caption & tagar per platform lengkap | [x] `caption.md`: Instagram Reels, TikTok, Facebook Reels, YouTube Shorts (judul 64 karakter + deskripsi + tag), semua dibuka "Halo #SobATRBPN,". Tagar hanya dari `gaya-bahasa.md` (IG 3, TikTok 3, FB 2, YT 3). Ditambah teks cover, alt text, dan SRT subtitle (bila VO). Tanpa jangka waktu, angka biaya/tarif, nomor peraturan. Shorts tanpa bab/timestamp (tidak berlaku untuk Shorts) |
+| Kontak/kanal ajakan benar | [x] Hanya "Info lengkap: IG @kantahkabkuburaya" di keempat platform (termasuk TikTok dan YouTube); tidak ada hotline, situs, atau handle TikTok `@kantahkabkuburaya_` |
+| Disetujui untuk tayang oleh (nama, tanggal) | [ ] Belum, diisi Humas |
+
+## Butir PERLU DICEK (harus dikonfirmasi manusia sebelum tayang)
+
+Sumber: `cek-fakta.md` bagian "Kesimpulan akhir: Masih harus dikonfirmasi manusia sebelum tayang" (pemeriksaan ulang).
+
+- [ ] **1. Siapa yang mengajukan pendaftaran jual beli (PRIORITAS)** (adegan 10–12; caption semua platform): warga langsung ke loket, disampaikan PPAT, atau elektronik. Teks sudah netral ("Jalur resmi", "Tanyakan PPAT Anda atau loket Kantor Pertanahan Kabupaten Kubu Raya"). Konfirmasi: **seksi teknis pendaftaran**. Dikonfirmasi oleh: ________
+- [ ] **2. Kebaruan syarat & penerapan persyaratan umum** (adegan 7–8f; daftar berkas di caption IG, FB, YT): daftar berkas dari Buku Pintar (dokumen 2010), padahal peralihan hak mungkin kini elektronik; apakah formulir, fotokopi KK, surat kuasa berlaku untuk jual beli. Konfirmasi: **seksi teknis pendaftaran**. Dikonfirmasi oleh: ________
+- [ ] **3. Pesan "Lewat jalur resmi, tanpa calo"** (adegan 13; caption IG, FB, YT): pesan waspada di `layanan-dan-regulasi.md` masih BELUM. Konfirmasi: **Humas**. Dikonfirmasi oleh: ________
+- [ ] **4. Kepanjangan PPAT, SPPT PBB, BPHTB, PPh** (adegan 5 teks kecil opsional; caption Facebook): dari pengetahuan umum, tidak ada di `pengetahuan/`. Risiko rendah. Konfirmasi: **Humas / Bapenda Kab. Kubu Raya**. Bila belum terkonfirmasi: hapus teks kecil di adegan 5 dan isi kurung di caption FB. Dikonfirmasi oleh: ________
+- [ ] **5. Identitas visual yang masih `[ISI]`** (seluruh video): warna pendamping (termasuk abu-abu netral kartu Waris/Hibah dan garis isi KTP), posisi logo & tagline, gaya ilustrasi. Konfirmasi: **Humas**. Dikonfirmasi oleh: ________
+- [ ] **6. Lisensi musik dan SFX berlaku untuk keempat platform** (audio master): catat judul trek, pustaka, dan syarat atribusi di `desain.md`. Bila trek mewajibkan atribusi, tambahkan baris atribusi ke caption terkait. Konfirmasi: **desainer-motion / editor-akhir** (setelah `desain.md` selesai). Dikonfirmasi oleh: ________
+- [ ] **7. Tanggal tayang**: belum ditentukan di brief. Ditentukan: **Humas**. Tanggal: ________
+
+Selesai (tidak lagi PERLU DICEK):
+- [x] **Durasi 45 detik**: diputuskan Humas 14-12-2026 (`brief.md`, cek fakta U10); butir 7 di `naskah.md` sudah ditandai SELESAI.
+
+## Catatan editor
+- Ejaan "sertipikat" (baku kantor), "balik nama / peralihan hak", dan "Kantor Pertanahan Kabupaten Kubu Raya" (penyebutan lengkap) konsisten di naskah dan caption; tidak memakai "BPN" saja atau "sertel". "Kantah Kubu Raya" hanya di baris sumber dan judul Shorts, sesuai `gaya-bahasa.md`.
+- Sapaan memakai "Halo #SobATRBPN," sesuai permintaan koordinator dan `gaya-bahasa.md` §Tagar. Catatan: §Sapaan di berkas yang sama menyebut "Halo Sobat ATR/BPN Kubu Raya". Dua bentuk ini sebaiknya diseragamkan Humas.
+- Isi caption tidak menambah klaim di luar naskah/carousel yang lolos cek fakta. Alur 4 langkah dan izin Kanwil/pusat dari caption FB carousel sengaja tidak dimuat (tidak ada di video).
+- Tidak ada janji ("pasti", "dijamin"), politik praktis, atau nama/logo PPAT, notaris, pengembang tertentu.
+- Pemeriksaan visual setelah `desain.md` selesai: teks layar sama dengan naskah; label "CONTOH" pada semua dokumen; tanpa "Rp"/angka nominal; tanpa nomor peraturan atau waktu layanan di layar; handle IG di y ±900–1100; uji tonton tanpa suara di ponsel dengan UI platform menyala.
+- Tidak ada unggahan atau penjadwalan yang dilakukan.
+
+**Status paket:** **siap ditinjau**. Belum siap unggah karena 7 butir PERLU DICEK belum dikonfirmasi, desain/durasi/audio belum diperiksa (`desain.md` sedang dibuat), dan persetujuan tayang belum ada.

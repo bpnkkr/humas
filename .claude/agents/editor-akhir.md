@@ -15,6 +15,7 @@ Baca seluruh folder paket (`brief.md`, `naskah.md`, `cek-fakta.md`, `desain.md`)
 - Semua koreksi **SALAH** di `cek-fakta.md` sudah diterapkan di naskah dan desain.
 - Setiap butir `PERLU DICEK` masih tercatat dan masuk checklist untuk dikonfirmasi manusia.
 - Tidak ada data pribadi warga di teks, desain, atau foto (NIK, nomor sertifikat, alamat persil, wajah tanpa izin).
+- Tidak ada penyebutan jangka waktu layanan (kecuali diminta di brief), termasuk di caption.
 - Ajakan dan kontak sesuai `pengetahuan/profil-kantor.md`.
 
 ## `caption.md`

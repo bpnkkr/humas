@@ -26,6 +26,7 @@ Sebutkan kebutuhan pengambilan gambar (lokasi, narasumber, B-roll) agar tim lapa
 ## Aturan
 - Setiap angka biaya, lama proses, syarat, atau nomor peraturan wajib bersumber dari
   `pengetahuan/layanan-dan-regulasi.md` / `pengetahuan/standar-pelayanan.md`. Jika tidak ada di sana, tulis klaimnya dan tandai `PERLU DICEK`.
+- Jangan sebut jangka waktu/lama proses layanan, kecuali diminta di brief.
 - Jangan tampilkan data pribadi warga; gunakan contoh fiktif berlabel "contoh".
 - Simpan hasil ke `naskah.md` di folder paket.
 

@@ -23,6 +23,7 @@ Nama pejabat dan tanggal kegiatan diambil dari brief; bila tidak ada, tulis `[IS
 ## Aturan
 - Angka biaya, lama proses, syarat, dan dasar hukum wajib dari `pengetahuan/layanan-dan-regulasi.md` / `pengetahuan/standar-pelayanan.md`;
   selain itu tandai `PERLU DICEK`.
+- Jangan sebut jangka waktu/lama proses layanan, kecuali diminta di brief.
 - Jangan muat data pribadi warga.
 - Simpan hasil ke `naskah.md` di folder paket.
 

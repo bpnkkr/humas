@@ -10,7 +10,7 @@ AGEN = {
     "perencana-konten": [],
     "penulis-video": ["PERLU DICEK"],
     "penulis-grafis": ["PERLU DICEK"],
-    "pemeriksa-regulasi": ["PERLU DICEK", "data pribadi"],
+    "pemeriksa-regulasi": ["PERLU DICEK", "data pribadi", "jangka waktu"],
     "desainer-grafis": [],
     "desainer-motion": [],
     "editor-akhir": ["PERLU DICEK", "data pribadi"],
@@ -23,7 +23,7 @@ PENGETAHUAN = [
     "gaya-bahasa.md",
     "spesifikasi-platform.md",
 ]
-CLAUDE_WAJIB = ["PERLU DICEK", "data pribadi", "persetujuan", "konten/"]
+CLAUDE_WAJIB = ["PERLU DICEK", "data pribadi", "persetujuan", "konten/", "jangka waktu"]
 
 
 def frontmatter(text):

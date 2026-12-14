@@ -19,6 +19,7 @@ Hindari bahasa kaku birokratis dan singkatan tanpa penjelasan.
 
 ## Larangan
 - Janji yang tidak pasti ("pasti selesai", "dijamin").
+- Menyebut lama proses layanan ("5 hari", "sehari jadi") — kebijakan Humas; hanya bila diminta di brief.
 - Menyalahkan atau menyindir warga.
 - Konten politik praktis, SARA, atau promosi pihak swasta (notaris/PPAT tertentu, pengembang).
 

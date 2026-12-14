@@ -4,7 +4,10 @@
 > Lampiran II–III **Peraturan Kepala BPN RI No. 1 Tahun 2010** tentang Standar Pelayanan dan Pengaturan Pertanahan
 > (ditetapkan 25 Januari 2010). Disalin 14 Desember 2026.
 >
-> **Status: BUKU PINTAR** — dokumen resmi kantor. Persyaratan dan jangka waktu di bawah boleh dipakai di konten
+> **Kebijakan Humas (14 Des 2026): jangka waktu layanan TIDAK disebutkan di konten**, kecuali diminta eksplisit di brief.
+> Kolom waktu di bawah hanya pengetahuan internal.
+>
+> **Status: BUKU PINTAR** — dokumen resmi kantor. Persyaratan di bawah boleh dipakai di konten
 > dengan menyebut sumber "Buku Pintar Pelayanan Kantah Kubu Raya". Aturan pakai:
 > - **Biaya:** buku hanya menyebut "sesuai ketentuan PP tentang jenis dan tarif PNBP" — **tidak ada angka**.
 >   Angka biaya tetap `PERLU DICEK`.

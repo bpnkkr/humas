@@ -19,6 +19,7 @@ PENGETAHUAN = [
     "profil-kantor.md",
     "identitas-visual.md",
     "layanan-dan-regulasi.md",
+    "standar-pelayanan.md",
     "gaya-bahasa.md",
     "spesifikasi-platform.md",
 ]

@@ -41,7 +41,9 @@ Panggil agen yang saling bebas secara paralel (mis. desainer grafis dan motion).
 
 ## Basis pengetahuan (`pengetahuan/`)
 Wajib dibaca agen sebelum bekerja: `profil-kantor.md`, `identitas-visual.md`, `layanan-dan-regulasi.md`,
-`gaya-bahasa.md`, `spesifikasi-platform.md`.
+`standar-pelayanan.md`, `gaya-bahasa.md`, `spesifikasi-platform.md`.
+`standar-pelayanan.md` (Buku Pintar Pelayanan) adalah rujukan utama syarat & jangka waktu layanan — ikuti aturan pakainya
+(tanpa angka biaya, jangan kutip dasar hukum lama).
 
 ## Pemeriksaan struktur
 Setelah mengubah agen atau pengetahuan, jalankan `python3 tools/validasi.py` (harus `LULUS`).

@@ -15,6 +15,8 @@
 | TikTok | @kantahkabkuburaya_ |
 | Facebook | Kantah Kab Kubu Raya |
 | YouTube | @kantahkabkuburaya |
+| X/Twitter | kantahkuburaya (tercantum di Buku Pintar) |
+| Tagline | Melayani, Profesional, Terpercaya |
 | Situs web | https://kab-kuburaya.atrbpn.go.id/ |
 | Kepala Kantor (nama & gelar resmi) | M. Husin, S.E., QRMP. |
 | Wilayah kerja | Seluruh Kabupaten Kubu Raya; kantor berada di Kec. Sungai Raya. 9 kecamatan: Batu Ampar, Kuala Mandor B, Kubu, Rasau Jaya, Sungai Ambawang, Sungai Kakap, Sungai Raya, Teluk Pakedai, Terentang — *daftar kecamatan dari pengetahuan umum; KONFIRMASI* |

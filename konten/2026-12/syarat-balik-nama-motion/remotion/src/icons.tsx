@@ -1,4 +1,5 @@
 import React from "react";
+import { Img, staticFile } from "remotion";
 import { BLUE, BLUE_TINT, FONT, GRAY, WHITE } from "./brand";
 
 // Ikon datar sederhana. Semua dokumen memakai stempel "CONTOH" dan tidak memuat
@@ -328,5 +329,13 @@ export const LogoPlaceholder: React.FC<{ w: number; h: number; c?: string; style
     }}
   >
     LOGO
+  </div>
+);
+
+// Logo resmi dari Humas (public/logo.png, PNG transparan, rasio 1856:626). Tidak digambar ulang,
+// proporsi tidak diubah. Teks logo berwarna hitam, jadi di atas latar biru diberi pelat putih.
+export const LogoResmi: React.FC<{ w: number; pad?: number; style?: React.CSSProperties }> = ({ w, pad = 22, style }) => (
+  <div style={{ background: WHITE, borderRadius: 24, padding: `${pad}px ${pad * 1.3}px`, display: "inline-block", ...style }}>
+    <Img src={staticFile("logo.png")} style={{ width: w, height: (w * 626) / 1856, display: "block" }} />
   </div>
 );

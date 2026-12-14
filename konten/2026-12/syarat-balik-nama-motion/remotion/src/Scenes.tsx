@@ -12,7 +12,7 @@ import {
   KartuId,
   Kuitansi,
   LembarPajak,
-  LogoPlaceholder,
+  LogoResmi,
   Loket,
   MapBerkas,
   Meja,
@@ -78,7 +78,7 @@ export const S01: React.FC = () => {
   return (
     <Bg color={BLUE}>
       <At x={LEFT} y={300} style={{ opacity: logoOp }}>
-        <LogoPlaceholder w={260} h={96} />
+        <LogoResmi w={400} />
       </At>
       <T top={600} size={136} color={WHITE} weight={900} style={{ transform: `scale(${scale})`, transformOrigin: "left center" }}>
         Baru beli tanah?
@@ -779,8 +779,8 @@ const Penutup: React.FC = () => {
   const op = (f: number) => interpolate(f, [0, 5], [0, 1], clamp);
   return (
     <>
-      <At x={LEFT} y={470} style={{ width: TEXT_W, display: "flex", justifyContent: "center", opacity: op(frame), transform: `scale(${0.9 + 0.1 * s1})` }}>
-        <LogoPlaceholder w={380} h={150} />
+      <At x={LEFT} y={420} style={{ width: TEXT_W, display: "flex", justifyContent: "center", opacity: op(frame), transform: `scale(${0.9 + 0.1 * s1})` }}>
+        <LogoResmi w={520} />
       </At>
       <T top={730} size={64} color={WHITE} weight={700} style={{ textAlign: "center", opacity: op(frame - 6), transform: `translateY(${(1 - s2) * 40}px)` }}>
         Info lengkap:

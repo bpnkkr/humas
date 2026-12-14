@@ -76,3 +76,9 @@ Semua pesan sudah tersampaikan tanpa suara.
 7. **Uji di ponsel:** tonton tanpa suara dengan UI platform menyala, terutama kolom tombol kanan dan caption bawah.
 
 Tidak ada unggahan atau penjadwalan yang dilakukan.
+
+### Pembaruan 14-12-2026 — logo resmi dipasang (koordinator)
+- Logo dari Humas (PNG transparan, dipangkas marginnya saja → `remotion/public/logo.png`, 1856×626; salinan arsip `aset/logo-kantah-kubu-raya.png`). Tidak digambar ulang, proporsi tetap.
+- Komponen `LogoResmi` (`src/icons.tsx`) menggantikan `LogoPlaceholder`: teks logo hitam sehingga di latar biru diberi pelat putih membulat.
+- Adegan 1: lebar logo 400 px di y 300. Penutup: lebar 520 px, dinaikkan ke y 420 agar tidak rapat dengan "Info lengkap:". Dicek dengan lapisan zona aman (`pratinjau/05-cek-zona-aman-penutup.png`, `pratinjau/00-pembuka-logo.png`).
+- MP4 dirender ulang: 1080×1920, 45,0 detik. Posisi logo final tetap PERLU DICEK Humas (masih [ISI] di identitas-visual.md).

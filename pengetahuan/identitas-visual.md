@@ -8,7 +8,7 @@
 | Warna pendamping (hex) | [ISI] |
 | Huruf judul | Ikuti brand kit Canva kantor |
 | Huruf isi | Ikuti brand kit Canva kantor |
-| Logo yang dipakai | Logo dari brand kit Canva kantor (jangan diambil dari internet) |
+| Logo yang dipakai | Logo dari Humas: `aset/logo-kantah-kubu-raya.png` (PNG transparan 1856×626, diserahkan Humas 14-12-2026) atau brand kit Canva kantor; jangan diambil dari internet. Teks logo hitam — di atas latar gelap/biru letakkan di pelat putih |
 | Posisi logo & tagline | [ISI] |
 | Brand kit Canva | Milik kantor, id `kAFl3HHFylk` — sumber utama warna, huruf, logo |
 | Templat Canva yang sudah ada | [ISI] |

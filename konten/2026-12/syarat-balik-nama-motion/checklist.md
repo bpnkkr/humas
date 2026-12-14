@@ -47,7 +47,7 @@ Selesai (tidak lagi PERLU DICEK):
 ## Status desain (diperbarui koordinator setelah desain.md selesai)
 - [x] Render: `syarat-balik-nama-motion.mp4` — 1080×1920, 30 fps, 45,0 detik, H.264; pratinjau di `pratinjau/`.
 - [x] Teks layar sama dengan naskah; zona aman 0–250 px atas & 1570–1920 px bawah bebas teks; dokumen berlabel CONTOH; tanpa wajah/data pribadi; kartu 8f tanpa kesan "lengkap" (dicek desainer, pratinjau ditinjau koordinator).
-- [ ] Logo — BELUM: masih kotak "LOGO". Humas sediakan PNG transparan ≥1000 px + posisi logo, lalu render ulang (lihat desain.md).
+- [x] Logo — resmi dari Humas sudah dipasang (pelat putih di latar biru), video dirender ulang 14-12-2026. Posisi logo final: konfirmasi Humas.
 - [ ] Huruf (Inter sementara) & warna abu-abu/tint biru — konfirmasi Humas.
 - [ ] Audio — BELUM: video tanpa musik; tambahkan trek berlisensi untuk keempat platform.
 - [ ] Uji tonton di ponsel tanpa suara dengan UI platform menyala.

@@ -10,14 +10,14 @@
 | Jam layanan loket | 08.00–15.00 WIB |
 | Layanan akhir pekan / jemput bola | PELATARAN (Pelayanan Pertanahan Akhir Pekan) — Sabtu & Minggu, 08.00–12.00 WIB |
 | Telepon / WhatsApp | Hotline: +62 896-1557-0005 · Pengaduan: 0811-1068-0000 |
-| Email | [ISI] |
+| Email | bpnkkr@gmail.com |
 | Instagram | @kantahkabkuburaya |
 | TikTok | @kantahkabkuburaya_ |
 | Facebook | Kantah Kab Kubu Raya |
 | YouTube | @kantahkabkuburaya |
 | Situs web | https://kab-kuburaya.atrbpn.go.id/ |
 | Kepala Kantor (nama & gelar resmi) | M. Husin, S.E., QRMP. |
-| Wilayah kerja | Kabupaten Kubu Raya — daftar kecamatan: [ISI] |
+| Wilayah kerja | Seluruh Kabupaten Kubu Raya; kantor berada di Kec. Sungai Raya. 9 kecamatan: Batu Ampar, Kuala Mandor B, Kubu, Rasau Jaya, Sungai Ambawang, Sungai Kakap, Sungai Raya, Teluk Pakedai, Terentang — *daftar kecamatan dari pengetahuan umum; KONFIRMASI* |
 | Brand kit Canva | Milik kantor (id `kAFl3HHFylk`) — wajib dipakai untuk semua desain |
 
 ## Kanal resmi untuk ajakan di konten

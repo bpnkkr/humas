@@ -4,7 +4,7 @@
 
 | Butir | Isi |
 |---|---|
-| Warna utama | Biru — kode hex persis ikuti brand kit Canva kantor; [ISI kode hex bila ada] |
+| Warna utama | Biru `#1800AD` |
 | Warna pendamping (hex) | [ISI] |
 | Huruf judul | Ikuti brand kit Canva kantor |
 | Huruf isi | Ikuti brand kit Canva kantor |

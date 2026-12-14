@@ -15,3 +15,4 @@
   - Netral soal siapa yang mengajukan pendaftaran (PERLU DICEK: warga/PPAT/elektronik) — pakai rumusan "Tanyakan PPAT Anda atau loket Kantor Pertanahan".
   - Kanal ajakan hanya IG @kantahkabkuburaya. Teks layar cukup besar & di zona aman UI platform.
   - Musik: hanya bebas royalti/berlisensi; tidak memakai lagu populer berhak cipta.
+  - **Keputusan Humas (14-12-2026):** durasi 45 detik (versi panjang) disetujui meski melebihi panduan motion grafis infografis 15–30 detik.

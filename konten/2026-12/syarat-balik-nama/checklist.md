@@ -13,7 +13,7 @@
 | Izin tampil untuk orang yang dapat dikenali di foto/video | [x] Tidak memakai foto/video orang; ilustrasi warga tanpa wajah jelas (arahan naskah). Pastikan di desain: lihat `desain.md` |
 | Logo & warna sesuai identitas visual | [ ] Lihat `desain.md` (wajib brand kit `kAFl3HHFylk`, logo tidak diubah) |
 | Ukuran & area aman sesuai platform | [ ] Lihat `desain.md` (target 1080×1350, 4:5, 8 slide; IG hingga 20 slide, FB album/carousel) |
-| Caption & tagar per platform lengkap | [x] `caption.md`: Instagram (hook + sapaan wajib "Halo #SobATRBPN,", ajakan, 3 tagar) dan Facebook (lengkap, tagar minimal). Tanpa jangka waktu, angka biaya/tarif, nomor peraturan. #sertifikatelektronik sengaja tidak dipakai |
+| Caption & tagar per platform lengkap | [x] `caption.md`: Instagram (hook + sapaan wajib "Halo #SobATRBPN Kubu Raya,", ajakan, 3 tagar) dan Facebook (lengkap, tagar minimal). Tanpa jangka waktu, angka biaya/tarif, nomor peraturan. #sertifikatelektronik sengaja tidak dipakai |
 | Kontak/kanal ajakan benar | [x] Hanya "Info lengkap: IG @kantahkabkuburaya" (sesuai `profil-kantor.md`); tidak ada hotline/situs/kanal lain |
 | Disetujui untuk tayang oleh (nama, tanggal) | [ ] Belum — diisi Humas |
 

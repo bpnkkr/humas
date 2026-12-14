@@ -121,7 +121,7 @@ Yang sengaja **tidak** dipakai dari carousel: alur 4 langkah di kantor (slide 5)
 - **Tidak perlu syuting lapangan, narasumber, atau B-roll.** Seluruhnya animasi.
 - Aset: logo dan huruf dari brand kit Canva `kAFl3HHFylk`; ikon datar (rumah/tanah, sertipikat, akta, pena, map, kartu identitas, lembar pajak, kuitansi, loket, siluet orang, tanda dilarang, panah berputar). Semua ikon dokumen berlabel **CONTOH**.
 - Musik bebas royalti/berlisensi + SFX ringan, dengan lisensi yang berlaku untuk keempat platform; catat judul trek dan sumber lisensinya.
-- Catatan untuk editor-akhir: sapaan "Halo #SobATRBPN," dimuat di caption, bukan di video (frame pertama adalah hook). Handle ajakan tetap IG @kantahkabkuburaya walaupun tayang di TikTok.
+- Catatan untuk editor-akhir: sapaan "Halo #SobATRBPN Kubu Raya," dimuat di caption, bukan di video (frame pertama adalah hook). Handle ajakan tetap IG @kantahkabkuburaya walaupun tayang di TikTok.
 - Opsional: rekaman VO (petugas Humas atau TTS) sesuai teks berurutan di atas.
 - Ekspor 1080×1920, 30 fps, MP4 (H.264). Satu master untuk keempat platform. Buat cover dari frame adegan 2.
 - Uji baca: tonton tanpa suara di ponsel dengan UI platform menyala untuk memastikan tidak ada teks tertutup.

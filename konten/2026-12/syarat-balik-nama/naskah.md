@@ -117,7 +117,7 @@ Info lengkap: IG @kantahkabkuburaya
 
 ## Draf caption dasar (Instagram/Facebook)
 
-Halo #SobATRBPN,
+Halo #SobATRBPN Kubu Raya,
 
 Baru membeli tanah atau rumah bersertipikat? Jangan lupa balik nama supaya nama pemilik di sertipikat sesuai dengan pemilik baru.
 

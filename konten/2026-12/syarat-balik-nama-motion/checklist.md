@@ -15,7 +15,7 @@
 | Ukuran & area aman sesuai platform | [ ] Lihat `desain.md` (target 1080×1920, 30 fps, MP4 H.264; atas 0–250 px dan bawah 1570–1920 px bebas teks; cover dari adegan 2) |
 | Durasi | [ ] Lihat `desain.md` (target 0:00–0:45). Keputusan durasi **sudah final**: 45 detik disetujui Humas 14-12-2026 (`brief.md`); masih dalam panduan Reels/TikTok edukasi 20–45 detik dan Shorts ≤ 60 detik |
 | Audio (musik/SFX/VO) | [ ] Lihat `desain.md` (trek bebas royalti/berlisensi untuk keempat platform, judul trek + sumber lisensi tercatat; bila VO dipakai, isi sama persis dengan teks layar). Terkait PERLU DICEK no. 6 |
-| Caption & tagar per platform lengkap | [x] `caption.md`: Instagram Reels, TikTok, Facebook Reels, YouTube Shorts (judul 64 karakter + deskripsi + tag), semua dibuka "Halo #SobATRBPN,". Tagar hanya dari `gaya-bahasa.md` (IG 3, TikTok 3, FB 2, YT 3). Ditambah teks cover, alt text, dan SRT subtitle (bila VO). Tanpa jangka waktu, angka biaya/tarif, nomor peraturan. Shorts tanpa bab/timestamp (tidak berlaku untuk Shorts) |
+| Caption & tagar per platform lengkap | [x] `caption.md`: Instagram Reels, TikTok, Facebook Reels, YouTube Shorts (judul 64 karakter + deskripsi + tag), semua dibuka "Halo #SobATRBPN Kubu Raya,". Tagar hanya dari `gaya-bahasa.md` (IG 3, TikTok 3, FB 2, YT 3). Ditambah teks cover, alt text, dan SRT subtitle (bila VO). Tanpa jangka waktu, angka biaya/tarif, nomor peraturan. Shorts tanpa bab/timestamp (tidak berlaku untuk Shorts) |
 | Kontak/kanal ajakan benar | [x] Hanya "Info lengkap: IG @kantahkabkuburaya" di keempat platform (termasuk TikTok dan YouTube); tidak ada hotline, situs, atau handle TikTok `@kantahkabkuburaya_` |
 | Disetujui untuk tayang oleh (nama, tanggal) | [ ] Belum, diisi Humas |
 
@@ -36,7 +36,7 @@ Selesai (tidak lagi PERLU DICEK):
 
 ## Catatan editor
 - Ejaan "sertipikat" (baku kantor), "balik nama / peralihan hak", dan "Kantor Pertanahan Kabupaten Kubu Raya" (penyebutan lengkap) konsisten di naskah dan caption; tidak memakai "BPN" saja atau "sertel". "Kantah Kubu Raya" hanya di baris sumber dan judul Shorts, sesuai `gaya-bahasa.md`.
-- Sapaan memakai "Halo #SobATRBPN," sesuai permintaan koordinator dan `gaya-bahasa.md` §Tagar. Catatan: §Sapaan di berkas yang sama menyebut "Halo Sobat ATR/BPN Kubu Raya". Dua bentuk ini sebaiknya diseragamkan Humas.
+- Sapaan memakai "Halo #SobATRBPN Kubu Raya," sesuai permintaan koordinator dan `gaya-bahasa.md` §Tagar. Catatan: §Sapaan di berkas yang sama menyebut "Halo Sobat ATR/BPN Kubu Raya". Dua bentuk ini sebaiknya diseragamkan Humas.
 - Isi caption tidak menambah klaim di luar naskah/carousel yang lolos cek fakta. Alur 4 langkah dan izin Kanwil/pusat dari caption FB carousel sengaja tidak dimuat (tidak ada di video).
 - Tidak ada janji ("pasti", "dijamin"), politik praktis, atau nama/logo PPAT, notaris, pengembang tertentu.
 - Pemeriksaan visual setelah `desain.md` selesai: teks layar sama dengan naskah; label "CONTOH" pada semua dokumen; tanpa "Rp"/angka nominal; tanpa nomor peraturan atau waktu layanan di layar; handle IG di y ±900–1100; uji tonton tanpa suara di ponsel dengan UI platform menyala.

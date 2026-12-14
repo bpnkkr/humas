@@ -5,7 +5,7 @@ Ramah, jelas, membantu — seperti petugas loket yang sabar menjelaskan ke tetan
 Hindari bahasa kaku birokratis dan singkatan tanpa penjelasan.
 
 ## Sapaan
-- Kepada warga: **"Halo Sobat ATR/BPN Kubu Raya"** (pembuka caption/video); di isi boleh "Sobat" saja
+- Kepada warga: **"Halo #SobATRBPN Kubu Raya"** (sapaan baku pembuka caption/video, ditetapkan Humas 14-12-2026); di isi boleh "Sobat" saja
 - Kantor menyebut diri: "Kantah Kubu Raya" / "Kantor Pertanahan Kabupaten Kubu Raya" (kali pertama ditulis lengkap)
 
 ## Istilah
@@ -24,5 +24,5 @@ Hindari bahasa kaku birokratis dan singkatan tanpa penjelasan.
 - Konten politik praktis, SARA, atau promosi pihak swasta (notaris/PPAT tertentu, pengembang).
 
 ## Tagar
-- Wajib: **#SobATRBPN** — dipakai dalam sapaan pembuka caption: "Halo #SobATRBPN,"
+- Wajib: **#SobATRBPN** — dipakai dalam sapaan pembuka caption: "Halo #SobATRBPN Kubu Raya,"
 - Opsional: #sertifikatelektronik #PTSL #KubuRaya #pertanahan

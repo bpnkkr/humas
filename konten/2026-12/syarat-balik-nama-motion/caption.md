@@ -23,7 +23,7 @@
 ## Instagram Reels
 
 ```
-Halo #SobATRBPN, baru beli tanah? Nama di sertipikat sudah ganti?
+Halo #SobATRBPN Kubu Raya, baru beli tanah? Nama di sertipikat sudah ganti?
 
 Balik nama atau peralihan hak setelah jual beli dimulai dari Akta Jual Beli (AJB) yang dibuat di hadapan PPAT. Setelah itu, siapkan berkasnya:
 - Sertipikat asli
@@ -58,7 +58,7 @@ Catatan:
 ## TikTok
 
 ```
-Halo #SobATRBPN, baru beli tanah? Balik nama sertipikat dimulai dari AJB di PPAT, siapkan berkasnya lengkap dan lewat jalur resmi. Info lengkap: IG @kantahkabkuburaya #KubuRaya #pertanahan
+Halo #SobATRBPN Kubu Raya, baru beli tanah? Balik nama sertipikat dimulai dari AJB di PPAT, siapkan berkasnya lengkap dan lewat jalur resmi. Info lengkap: IG @kantahkabkuburaya #KubuRaya #pertanahan
 ```
 
 Catatan:
@@ -73,7 +73,7 @@ Catatan:
 ## Facebook Reels
 
 ```
-Halo #SobATRBPN,
+Halo #SobATRBPN Kubu Raya,
 
 Baru membeli tanah atau rumah bersertipikat? Jangan lupa balik nama, supaya nama pemilik di sertipikat sesuai dengan pemilik barunya.
 
@@ -117,7 +117,7 @@ Syarat Balik Nama Sertipikat karena Jual Beli | Kantah Kubu Raya
 
 **Deskripsi:**
 ```
-Halo #SobATRBPN, baru beli tanah? Nama di sertipikat sudah ganti?
+Halo #SobATRBPN Kubu Raya, baru beli tanah? Nama di sertipikat sudah ganti?
 
 Balik nama atau peralihan hak setelah jual beli dimulai dari Akta Jual Beli (AJB) yang dibuat di hadapan PPAT. Siapkan berkasnya:
 - Sertipikat asli

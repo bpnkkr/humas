@@ -1,8 +1,10 @@
 import React from "react";
 import { AbsoluteFill, Sequence } from "remotion";
 import { FONT, H, LEFT, RIGHT, SAFE_BOTTOM, SAFE_TOP, SCENES, SceneId, sec, W } from "./brand";
+import { Landscape, Texture } from "./style";
 import {
   CatatanSumber,
+  PapanBerkas,
   S01,
   S02,
   S03,
@@ -61,9 +63,16 @@ const SafeZone: React.FC = () => {
 
 export const SyaratBalikNama: React.FC<VideoProps> = ({ showSafeZone }) => {
   const s7 = SCENES.find((s) => s.id === "s07")!;
+  const s8e = SCENES.find((s) => s.id === "s08e")!;
   const s8f = SCENES.find((s) => s.id === "s08f")!;
   return (
-    <AbsoluteFill style={{ fontFamily: FONT, background: "#FFFFFF" }}>
+    <AbsoluteFill style={{ fontFamily: FONT, background: "#6E4A5A" }}>
+      {/* Lanskap global (suasana senja ↔ siang, parallax pelan) */}
+      <Landscape />
+      {/* Papan berkas: judul "Siapkan berkas ini" + papan kertas, adegan 7–8e */}
+      <Sequence name="papan-berkas" from={sec(s7.start)} durationInFrames={sec(s8e.end) - sec(s7.start)}>
+        <PapanBerkas />
+      </Sequence>
       {SCENES.map((s) => {
         const C = MAP[s.id];
         return (
@@ -75,6 +84,8 @@ export const SyaratBalikNama: React.FC<VideoProps> = ({ showSafeZone }) => {
       <Sequence name="catatan-sumber" from={sec(s7.start)} durationInFrames={sec(s8f.end) - sec(s7.start)}>
         <CatatanSumber />
       </Sequence>
+      {/* Tekstur linen + vignette di atas semua lapisan */}
+      <Texture />
       {showSafeZone ? <SafeZone /> : null}
     </AbsoluteFill>
   );

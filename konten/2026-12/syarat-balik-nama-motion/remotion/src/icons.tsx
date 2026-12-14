@@ -1,6 +1,8 @@
 import React from "react";
-import { Img, staticFile } from "remotion";
-import { BLUE, BLUE_TINT, FONT, GRAY, WHITE } from "./brand";
+import { FONT, GRAY, INK, PAPER, PAPER_DARK, TERRA } from "./brand";
+
+const BLUE = INK; // gaya v2: garis ikon cokelat tinta
+const WHITE = PAPER; // gaya v2: isi kertas krem
 
 // Ikon datar sederhana. Semua dokumen memakai stempel "CONTOH" dan tidak memuat
 // nomor, nama, foto, barcode, lambang negara, atau tata letak dokumen asli.
@@ -10,7 +12,6 @@ type IconProps = { size?: number; c?: string; bg?: string; style?: React.CSSProp
 // ---------- Stempel CONTOH (HTML agar selalu tajam & terbaca) ----------
 export const Contoh: React.FC<{ fontSize: number; c?: string; bg?: string; top?: string }> = ({
   fontSize,
-  c = BLUE,
   bg = WHITE,
   top = "50%",
 }) => (
@@ -20,8 +21,8 @@ export const Contoh: React.FC<{ fontSize: number; c?: string; bg?: string; top?:
       left: "50%",
       top,
       transform: "translate(-50%, -50%) rotate(-12deg)",
-      border: `${Math.max(3, fontSize * 0.14)}px solid ${c}`,
-      color: c,
+      border: `${Math.max(3, fontSize * 0.14)}px solid ${TERRA}`,
+      color: TERRA,
       background: bg,
       fontFamily: FONT,
       fontWeight: 900,
@@ -250,7 +251,7 @@ export const Loket: React.FC<IconProps> = ({ size = 260, c = BLUE, bg = WHITE, s
   <svg viewBox="0 0 200 180" width={size} height={size * 0.9} style={style}>
     <rect x={20} y={10} width={160} height={30} rx={6} fill={c} />
     <rect x={30} y={40} width={140} height={90} fill={bg} stroke={c} strokeWidth={6} />
-    <rect x={56} y={56} width={88} height={56} rx={4} fill={BLUE_TINT} stroke={c} strokeWidth={4} />
+    <rect x={56} y={56} width={88} height={56} rx={4} fill={PAPER_DARK} stroke={c} strokeWidth={4} />
     <rect x={10} y={128} width={180} height={16} rx={4} fill={c} />
     <rect x={30} y={144} width={140} height={34} fill={c} opacity={0.85} />
   </svg>
@@ -303,39 +304,4 @@ export const Panah: React.FC<IconProps & { p?: number }> = ({ size = 300, c = BL
   </svg>
 );
 
-// Placeholder logo: logo resmi (brand kit kAFl3HHFylk / aset MAHdrOvlSyQ) belum tersedia
-// dalam resolusi layak. JANGAN diganti gambar ulang logo — pasang berkas resmi dari Humas.
-export const LogoPlaceholder: React.FC<{ w: number; h: number; c?: string; style?: React.CSSProperties }> = ({
-  w,
-  h,
-  c = WHITE,
-  style,
-}) => (
-  <div
-    style={{
-      width: w,
-      height: h,
-      border: `4px dashed ${c}`,
-      borderRadius: 14,
-      color: c,
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "center",
-      fontFamily: FONT,
-      fontWeight: 800,
-      fontSize: Math.min(44, h * 0.4),
-      letterSpacing: 6,
-      ...style,
-    }}
-  >
-    LOGO
-  </div>
-);
-
-// Logo resmi dari Humas (public/logo.png, PNG transparan, rasio 1856:626). Tidak digambar ulang,
-// proporsi tidak diubah. Teks logo berwarna hitam, jadi di atas latar biru diberi pelat putih.
-export const LogoResmi: React.FC<{ w: number; pad?: number; style?: React.CSSProperties }> = ({ w, pad = 22, style }) => (
-  <div style={{ background: WHITE, borderRadius: 24, padding: `${pad}px ${pad * 1.3}px`, display: "inline-block", ...style }}>
-    <Img src={staticFile("logo.png")} style={{ width: w, height: (w * 626) / 1856, display: "block" }} />
-  </div>
-);
+// Gaya v2: logo kantor TIDAK dimuat di video (permintaan Humas). public/logo.png dibiarkan, tidak dipakai.

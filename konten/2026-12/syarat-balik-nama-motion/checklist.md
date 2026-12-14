@@ -11,7 +11,7 @@
 | Butir PERLU DICEK sudah dikonfirmasi oleh (nama/seksi) | [ ] **Belum**: 7 butir terbuka, lihat daftar di bawah |
 | Tanpa data pribadi warga (teks, desain, foto) | [x] Naskah, subtitle, dan caption: tidak ada NIK, nomor sertipikat/NIB, nomor berkas, alamat persil, atau nama warga. [ ] Desain: lihat `desain.md` (dokumen ilustrasi berlabel "CONTOH", KTP tanpa foto/nama/nomor, tanpa barcode) |
 | Izin tampil untuk orang yang dapat dikenali di foto/video | [x] Tidak ada syuting/foto orang; warga digambarkan sebagai siluet tanpa wajah (arahan naskah). Bila VO petugas Humas dipakai, nama pengisi suara tidak ditampilkan tanpa persetujuannya. [ ] Pastikan di desain: lihat `desain.md` |
-| Logo & warna sesuai identitas visual | [ ] Lihat `desain.md` (wajib brand kit `kAFl3HHFylk`, biru `#1800AD` + putih, logo tidak diubah). Catatan: warna pendamping, posisi logo & tagline di `identitas-visual.md` masih `[ISI]` (PERLU DICEK no. 5) |
+| Logo & warna sesuai identitas visual | [ ] Gaya v2 mengikuti video referensi Humas (lihat `desain.md`). **Tanpa logo** atas permintaan Humas (14-12-2026). Biru `#1800AD` untuk label/pil; warna krem, kuning, terakota, hijau masih usulan karena warna pendamping di `identitas-visual.md` `[ISI]` (PERLU DICEK no. 5) |
 | Ukuran & area aman sesuai platform | [ ] Lihat `desain.md` (target 1080×1920, 30 fps, MP4 H.264; atas 0–250 px dan bawah 1570–1920 px bebas teks; cover dari adegan 2) |
 | Durasi | [ ] Lihat `desain.md` (target 0:00–0:45). Keputusan durasi **sudah final**: 45 detik disetujui Humas 14-12-2026 (`brief.md`); masih dalam panduan Reels/TikTok edukasi 20–45 detik dan Shorts ≤ 60 detik |
 | Audio (musik/SFX/VO) | [ ] Lihat `desain.md` (trek bebas royalti/berlisensi untuk keempat platform, judul trek + sumber lisensi tercatat; bila VO dipakai, isi sama persis dengan teks layar). Terkait PERLU DICEK no. 6 |
@@ -27,7 +27,7 @@ Sumber: `cek-fakta.md` bagian "Kesimpulan akhir: Masih harus dikonfirmasi manusi
 - [ ] **2. Kebaruan syarat & penerapan persyaratan umum** (adegan 7–8f; daftar berkas di caption IG, FB, YT): daftar berkas dari Buku Pintar (dokumen 2010), padahal peralihan hak mungkin kini elektronik; apakah formulir, fotokopi KK, surat kuasa berlaku untuk jual beli. Konfirmasi: **seksi teknis pendaftaran**. Dikonfirmasi oleh: ________
 - [ ] **3. Pesan "Lewat jalur resmi, tanpa calo"** (adegan 13; caption IG, FB, YT): pesan waspada di `layanan-dan-regulasi.md` masih BELUM. Konfirmasi: **Humas**. Dikonfirmasi oleh: ________
 - [ ] **4. Kepanjangan PPAT, SPPT PBB, BPHTB, PPh** (adegan 5 teks kecil opsional; caption Facebook): dari pengetahuan umum, tidak ada di `pengetahuan/`. Risiko rendah. Konfirmasi: **Humas / Bapenda Kab. Kubu Raya**. Bila belum terkonfirmasi: hapus teks kecil di adegan 5 dan isi kurung di caption FB. Dikonfirmasi oleh: ________
-- [ ] **5. Identitas visual yang masih `[ISI]`** (seluruh video): warna pendamping (termasuk abu-abu netral kartu Waris/Hibah dan garis isi KTP), posisi logo & tagline, gaya ilustrasi. Konfirmasi: **Humas**. Dikonfirmasi oleh: ________
+- [ ] **5. Identitas visual yang masih `[ISI]`** (seluruh video): palet usulan gaya v2 (krem #F3E6C8, cokelat #3A2418, kuning #F5C342, terakota #B5432E, hijau #5F8A55), huruf Alfa Slab One + Inter, gaya ilustrasi poster/paper-cut. Konfirmasi: **Humas**. Dikonfirmasi oleh: ________
 - [ ] **6. Lisensi musik dan SFX berlaku untuk keempat platform** (audio master): catat judul trek, pustaka, dan syarat atribusi di `desain.md`. Bila trek mewajibkan atribusi, tambahkan baris atribusi ke caption terkait. Konfirmasi: **desainer-motion / editor-akhir** (setelah `desain.md` selesai). Dikonfirmasi oleh: ________
 - [ ] **7. Tanggal tayang**: belum ditentukan di brief. Ditentukan: **Humas**. Tanggal: ________
 
@@ -47,7 +47,9 @@ Selesai (tidak lagi PERLU DICEK):
 ## Status desain (diperbarui koordinator setelah desain.md selesai)
 - [x] Render: `syarat-balik-nama-motion.mp4` — 1080×1920, 30 fps, 45,0 detik, H.264; pratinjau di `pratinjau/`.
 - [x] Teks layar sama dengan naskah; zona aman 0–250 px atas & 1570–1920 px bawah bebas teks; dokumen berlabel CONTOH; tanpa wajah/data pribadi; kartu 8f tanpa kesan "lengkap" (dicek desainer, pratinjau ditinjau koordinator).
-- [x] Logo — resmi dari Humas sudah dipasang (pelat putih di latar biru), video dirender ulang 14-12-2026. Posisi logo final: konfirmasi Humas.
+- [x] Logo — tidak dipakai di video atas permintaan Humas (14-12-2026); berkas logo tetap diarsip di `aset/`.
 - [ ] Huruf (Inter sementara) & warna abu-abu/tint biru — konfirmasi Humas.
 - [ ] Audio — BELUM: video tanpa musik; tambahkan trek berlisensi untuk keempat platform.
 - [ ] Uji tonton di ponsel tanpa suara dengan UI platform menyala.
+
+- [x] Gaya v2 (14-12-2026): mengikuti video referensi Humas — ilustrasi poster/paper-cut, tekstur kain, judul slab krem; teks layar & timecode tidak berubah; zona aman dicek ±55 frame. MP4 ±42,5 MB (bisa diperkecil dengan render CRF 22 bila perlu).

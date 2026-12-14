@@ -28,8 +28,8 @@
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc",
-    "render": "remotion render SyaratBalikNama ../syarat-balik-nama-motion.mp4 --codec=h264 --crf=18",
-    "stills": "remotion still SyaratBalikNama ../pratinjau/01-cover-adegan2.png --frame=78 && remotion still SyaratBalikNama ../pratinjau/02-kartu-berkas-8b.png --frame=545 && remotion still SyaratBalikNama ../pratinjau/03-kartu-berkas-8e.png --frame=785 && remotion still SyaratBalikNama ../pratinjau/04-penutup.png --frame=1345"
+    "render": "remotion render SyaratBalikNama ../syarat-balik-nama-motion.mp4 --codec=h264 --crf=18 --browser-executable=/usr/bin/google-chrome",
+    "stills": "remotion still SyaratBalikNama ../pratinjau/00-pembuka.png --frame=0 --browser-executable=/usr/bin/google-chrome && remotion still SyaratBalikNama ../pratinjau/01-cover-adegan2.png --frame=78 --browser-executable=/usr/bin/google-chrome && remotion still SyaratBalikNama ../pratinjau/02-kartu-berkas-8b.png --frame=545 --browser-executable=/usr/bin/google-chrome && remotion still SyaratBalikNama ../pratinjau/03-kartu-berkas-8e.png --frame=785 --browser-executable=/usr/bin/google-chrome && remotion still SyaratBalikNama ../pratinjau/04-penutup.png --frame=1345 --browser-executable=/usr/bin/google-chrome && remotion still SyaratBalikNama ../pratinjau/05-cek-zona-aman-penutup.png --frame=1345 --props='{\"showSafeZone\":true}' --browser-executable=/usr/bin/google-chrome"
   },
   "allowScripts": {
     "esbuild": false

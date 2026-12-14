@@ -2,12 +2,24 @@
 // Warna utama resmi: #1800AD. Abu-abu netral = usulan (PERLU DICEK Humas, warna pendamping masih [ISI]).
 export const BLUE = "#1800AD";
 export const WHITE = "#FFFFFF";
-export const GRAY = "#9C9CB0"; // PERLU DICEK
 export const BLUE_TINT = "rgba(24, 0, 173, 0.08)";
 export const BLUE_SOFT = "rgba(24, 0, 173, 0.18)";
 
-// Huruf: Inter (OFL) sebagai pengganti sementara huruf brand kit Canva (PERLU DICEK).
+// ---- Gaya v2 (poster vintage / paper-cut, mengikuti referensi Humas) ----
+// Semua warna di bawah ini USULAN pendamping biru #1800AD (PERLU DICEK Humas;
+// warna pendamping di identitas-visual.md masih [ISI]).
+export const CREAM = "#F3E6C8"; // krem: judul, awan, kertas
+export const PAPER = "#F7EDD6"; // kertas kartu/papan
+export const PAPER_DARK = "#E6D3AE"; // kertas tua (tepi, bayangan)
+export const INK = "#3A2418"; // cokelat tinta: bingkai, bayangan judul, teks di kertas
+export const YELLOW = "#F5C342"; // kuning sorot (kata kunci, papan tanda)
+export const TERRA = "#B5432E"; // terakota: stempel CONTOH, coret
+export const GREEN = "#5F8A55"; // hijau daun/bukit
+export const GRAY = "#B7A585"; // garis isi dokumen (tan netral, usulan)
+
+// Huruf: Alfa Slab One (SIL OFL 1.1) untuk judul; Inter (SIL OFL 1.1) untuk label & subtitle.
 export const FONT = "Inter";
+export const SLAB = "Alfa Slab One";
 
 export const FPS = 30;
 export const W = 1080;

@@ -2,6 +2,8 @@
 
 ## Motion
 
+> **Berlaku sekarang: Gaya v2** (lihat bagian "Gaya v2 — mengikuti referensi Humas" di akhir berkas). Tabel dan keputusan di bawah ini adalah versi pertama (v1); bagian yang diubah v2 (visual, huruf, warna, logo, ukuran berkas) mengikuti bagian v2.
+
 | Butir | Isi |
 |---|---|
 | Alat | **Remotion 4.0.549** (React, dirender lokal). Canva tidak dipakai: dari pekerjaan carousel, elemen Canva AI tidak bisa disunting lewat API dan latar AI memuat logo/judul samar (logo dobel). Di Remotion teks, warna, timecode, dan zona aman dikendalikan persis lewat kode. |
@@ -82,3 +84,83 @@ Tidak ada unggahan atau penjadwalan yang dilakukan.
 - Komponen `LogoResmi` (`src/icons.tsx`) menggantikan `LogoPlaceholder`: teks logo hitam sehingga di latar biru diberi pelat putih membulat.
 - Adegan 1: lebar logo 400 px di y 300. Penutup: lebar 520 px, dinaikkan ke y 420 agar tidak rapat dengan "Info lengkap:". Dicek dengan lapisan zona aman (`pratinjau/05-cek-zona-aman-penutup.png`, `pratinjau/00-pembuka-logo.png`).
 - MP4 dirender ulang: 1080×1920, 45,0 detik. Posisi logo final tetap PERLU DICEK Humas (masih [ISI] di identitas-visual.md).
+
+## Gaya v2 — mengikuti referensi Humas (14-12-2026)
+
+Motion dirombak gayanya mengikuti video referensi gaya dari Humas (poster vintage / paper-cut). Yang ditiru hanya **gaya umum**; isi, karakter, dan handle akun referensi tidak dipakai. Teks, timecode, dan isi faktual tidak berubah.
+
+| Butir | Isi |
+|---|---|
+| Berkas render (master) | `konten/2026-12/syarat-balik-nama-motion/syarat-balik-nama-motion.mp4` |
+| Spesifikasi | 1080×1920 (9:16), 30 fps, H.264 (CRF 18), **45,0 detik** (1.350 frame), **±42,5 MB** (naik dari ±5,4 MB karena tekstur linen). **Tanpa audio.** Timecode adegan tetap (`SCENES` di `remotion/src/brand.ts`). |
+| Pratinjau | `pratinjau/00-pembuka.png` (frame 0) · `01-cover-adegan2.png` (cover, frame 78) · `02-kartu-berkas-8b.png` (545) · `03-kartu-berkas-8e.png` (785) · `04-penutup.png` (1345) · `05-cek-zona-aman-penutup.png` (penutup + lapisan zona aman). `00-pembuka-logo.png` dihapus karena logo tidak dipakai lagi. |
+| Kode | `remotion/src/style.tsx` (baru: lanskap, tekstur, komponen judul/bar/papan/kartu/pil), `Scenes.tsx` (ditulis ulang), `Video.tsx` (lanskap global + papan berkas + tekstur), `icons.tsx` (warna tinta/kertas, komponen logo dihapus), `brand.ts` (palet v2), `Root.tsx` (huruf slab). Aset baru: `public/linen.png` (tekstur buatan sendiri, dibuat dengan skrip derau acak), `public/fonts/AlfaSlabOne-Regular.woff2`. |
+| Render ulang | `cd remotion && npm run render && npm run stills` (opsi `--browser-executable=/usr/bin/google-chrome` sudah ada di skrip npm). |
+
+### Ciri gaya yang diterapkan
+- **Lanskap berlapis paper-cut** (satu lapisan global di bawah semua adegan): langit gradasi, matahari dengan pendar, awan krem dua tona, 4 lapis bukit bergelombang dengan bayangan kertas, sungai dengan garis pantulan berkilau, perahu layar, tiga pohon kelapa di tepi kiri/kanan. Nuansa sungai Kalimantan/Kubu Raya yang generik, **tanpa landmark nyata**.
+- **Gerak:** awan *drift* pelan, bukit *parallax* (lapis depan bergerak lebih jauh), kelapa bergoyang, perahu terombang-ambing dan bergeser pelan, garis air berkilau. Elemen adegan masuk dengan *pop*/naik halus dan keluar dengan pudar/geser.
+- **Pergantian suasana:** senja hangat (adegan 1–2, lalu 10–13 dengan sinar matahari/*sunburst* di ringkasan dan penutup) dan siang biru (adegan 3–9, termasuk bagian berkas). Peralihan warna berlangsung ±12 frame di batas adegan.
+- **Tekstur linen** di seluruh layar (PNG derau serat horizontal/vertikal, *blend* overlay ±42%) + **vignette** lembut.
+- **Judul besar** huruf slab krem, kapital, dengan garis tepi dan bayangan/emboss cokelat tinta.
+- **Bar label** biru `#1800AD` dengan teks kapital berjarak lebar (mis. "(PERALIHAN HAK):", "JADI DASAR BALIK NAMA", "SYARATNYA BEDA.", tagline).
+- **Papan tanda kuning** miring untuk kata kunci (mis. "SUDAH GANTI?", "PPAT", "TANPA CALO", handle IG).
+- **Kartu kertas miring** berbingkai garis putus-putus dengan bayangan (gaya prangko/foto) untuk semua ilustrasi dokumen dan ikon; **label-pita miring** ("PENJUAL", "PEMBELI", "LANGKAH 1").
+- **Pil subtitle** biru `#1800AD`, teks putih, satu kata kunci kuning (adegan 3, 9, 11), selalu di y ±1390–1530.
+- **Papan kertas** (adegan 7–8e) dengan kepala bar biru tanpa teks, berisi kartu dokumen dan teks berkas.
+
+### Palet v2 (usulan — PERLU DICEK)
+| Peran | Warna |
+|---|---|
+| Warna resmi: bar label, pil subtitle, kepala papan, catatan sumber | biru `#1800AD` |
+| Teks judul, awan, kertas | krem `#F3E6C8`, kertas `#F7EDD6` |
+| Garis/bingkai/bayangan judul, teks di kertas | cokelat tinta `#3A2418` |
+| Sorot kata kunci, papan tanda | kuning `#F5C342` |
+| Stempel CONTOH, tanda dilarang | terakota `#B5432E` |
+| Centang berkas, daun, bukit siang | hijau `#5F8A55` |
+| Garis isi dokumen (pengganti abu-abu v1) | tan `#B7A585` |
+| Lanskap senja / siang | gradasi terakota–jingga–mauve / biru langit–hijau–teal (lihat `style.tsx`) |
+
+### Huruf dan lisensi
+- **Alfa Slab One** (judul, papan tanda, teks berkas). Hak cipta 2016 The Alfa Slab One Project Authors, **SIL Open Font License 1.1**. Berkas diambil dari paket npm `@fontsource/alfa-slab-one` 5.3.1 (subset latin); lisensi disalin ke `remotion/public/fonts/LICENSE-AlfaSlabOne.txt`.
+- **Inter** (bar label, pil subtitle, stempel, catatan sumber), SIL OFL 1.1, tetap seperti v1 (`LICENSE-Inter.txt`).
+- Huruf resmi brand kit belum terbaca dari sini; kedua huruf ini tetap pengganti (PERLU DICEK).
+
+### Logo dihapus
+Atas permintaan Humas terbaru, **logo kantor tidak dimuat sama sekali** di video (adegan 1 dan penutup), tanpa placeholder pengganti. Komponen `LogoResmi`/`LogoPlaceholder` dihapus dari kode. Berkas `remotion/public/logo.png` dibiarkan di folder tetapi tidak dipakai. Petunjuk "Memasang logo resmi" di bagian v1 tidak berlaku lagi.
+
+### Keputusan per adegan yang berubah (teks tetap persis naskah)
+Teks dipecah menjadi judul / papan tanda / bar / pil. Semua kata diambil utuh dari teks layar adegan yang sama; tidak ada kata atau klaim baru. Judul, papan tanda, dan bar memakai huruf kapital sebagai gaya (kata tidak berubah). Handle IG tetap huruf kecil.
+
+| # | Susunan teks v2 | Visual v2 |
+|---|---|---|
+| 1 | Judul "BARU BELI TANAH?" (*slam-in*, terbaca sejak frame 0) | Senja; kartu prangko rumah + bidang tanah memantul masuk. **Logo dihapus.** |
+| 2 | Judul "NAMA DI SERTIPIKAT" + papan kuning "SUDAH GANTI?" | Kartu sertipikat CONTOH naik (tetap di atas y 1570), gelembung "?" kuning, panah berputar; cover frame 78 |
+| 3 | Judul "BALIK NAMA" + bar "(PERALIHAN HAK):" + pil "catat **pemilik baru** di sertipikat" | Siang; siluet tanpa wajah dengan pita "PENJUAL"/"PEMBELI", kartu sertipikat CONTOH berpindah; keluar geser kiri |
+| 4 | Pita "LANGKAH 1" + judul "LANGKAH AWAL:" + papan kuning "AKTA JUAL BELI (AJB)" | Kartu akta CONTOH + pena menggores tanda tangan abstrak; keluar: teks memudar lalu kartu akta *zoom* (tanpa teks masuk zona aman) |
+| 5 | Judul "DIBUAT DI HADAPAN" + papan kuning "PPAT" | Kartu adegan meja: dua siluet berhadapan dengan satu petugas, akta CONTOH. Kepanjangan PPAT tetap tidak dipakai |
+| 6 | Judul besar "AJB" + bar "JADI DASAR BALIK NAMA" | Kartu akta masuk ke map; map terbuka |
+| 7 | Judul "SIAPKAN BERKAS INI" (tetap tampil sebagai judul bagian sampai akhir 8e) | Papan kertas naik dari bawah; map terbuka + checklist; catatan sumber di bar biru y ±1438–1500 |
+| 8a–8e | Teks berkas di papan (slab cokelat tinta, centang hijau per baris); "(sesuai ketentuan)" Inter miring 50 px | Kartu prangko dokumen CONTOH per berkas; **penanda kemajuan = kartu mini berkas sebelumnya yang bertambah, tanpa angka dan tanpa total**; papan naik dan memudar di akhir 8e |
+| 8f | Judul "PERSYARATAN UMUM LAIN?" + papan kuning "TANYAKAN DI LOKET" | **Tanpa papan, kartu mini, atau centang**, tanpa kata "lengkap"; map + kartu loket + gelembung "?" bergeser keluar kanan |
+| 9 | Judul "WARIS ATAU HIBAH?" + bar "SYARATNYA BEDA." + pil "Tanyakan **di loket.**" | Tiga kartu prangko: "JUAL BELI" (panel kuning, akta CONTOH), "WARIS" dan "HIBAH" (panel redup + "?") |
+| 10 | Tiga baris: lingkaran angka 1/2/3 + papan kuning "AJB DI PPAT", "BERKAS LENGKAP", "JALUR RESMI" (masuk tiap 1 detik) | Senja + sinar matahari berputar pelan; kartu akta, map, loket |
+| 11 | Judul "RAGU SOAL BERKAS" + pil "atau cara **pengajuannya?**" | Siluet tanpa wajah + gelembung "?" kuning yang "pecah" |
+| 12 | Ketukan 1: judul "TANYAKAN" + papan kuning "PPAT ANDA". Ketukan 2: judul "ATAU LOKET" + papan kertas "KANTOR PERTANAHAN KABUPATEN KUBU RAYA" | Kartu meja PPAT generik, lalu kartu loket; dua frasa tidak tampil bersamaan |
+| 13 | Judul "LEWAT JALUR RESMI," + papan kuning "TANPA CALO" → judul "INFO LENGKAP:" + papan kuning "IG @kantahkabkuburaya" (y ±870–960) + bar tagline "MELAYANI, PROFESIONAL, TERPERCAYA" | Kartu tanda dilarang terakota di atas siluet perantara (ramah); penutup dengan sinar matahari. **Logo dihapus.** |
+
+### Pemeriksaan v2
+- Teks dicocokkan dengan kolom "Teks layar" naskah: tidak ada kata tambahan selain label yang diizinkan naskah (LANGKAH 1, PENJUAL/PEMBELI, JUAL BELI/WARIS/HIBAH, CONTOH, catatan sumber, tagline). Tanpa jangka waktu, biaya/"Rp", nomor peraturan, data pribadi, wajah, logo PPAT/notaris. Semua dokumen berstempel CONTOH. Kartu 8f tanpa centang dan tanpa kesan "lengkap".
+- Zona aman: ±55 frame diperiksa dengan lapisan zona aman atau garis batas, termasuk frame transisi (masuk adegan 2, *zoom* adegan 4, papan naik/turun, peralihan suasana, pergantian frasa 12 dan 13). Dua masalah transisi ditemukan dan diperbaiki: kartu sertipikat adegan 2 yang sempat masuk dari bawah y 1570, dan judul adegan 4 / papan berkas yang sempat terdorong ke 0–250 px saat keluar. Hasil akhir: tidak ada teks di 0–250 px atau 1570–1920 px. Teks utama di x 60–930.
+- Keterbacaan di ponsel: judul slab 84–250 px dengan garis tepi + bayangan cokelat tinta sehingga terbaca di langit siang maupun senja; teks di papan/kartu berwarna gelap di atas kertas krem; pil dan bar biru pekat dengan teks putih/krem; catatan sumber 33 px. Tekstur dibuat halus agar tidak mengganggu huruf.
+- `npx tsc` dan `eslint` lulus. Hasil `ffprobe`: 1080×1920, 30 fps, 1.350 frame, 45,000 detik, tanpa trek audio.
+
+### PERLU DICEK (gaya v2)
+1. **Warna pendamping usulan** (krem, cokelat tinta, kuning, terakota, hijau, tan, palet lanskap senja/siang). `identitas-visual.md` masih `[ISI]`. Hanya biru `#1800AD` yang warna resmi.
+2. **Huruf**: Alfa Slab One + Inter (OFL) masih pengganti huruf brand kit.
+3. **Gaya ilustrasi** (poster vintage/paper-cut, lanskap sungai generik) sebagai gaya kantor: konfirmasi Humas, karena `identitas-visual.md` masih `[ISI]` untuk gaya ilustrasi.
+4. **Tanpa logo**: sesuai permintaan Humas. Pastikan ini juga keputusan untuk unggahan akhir (identitas kantor hanya dari handle IG dan tagline).
+5. **Ukuran berkas ±42,5 MB** karena tekstur. Masih wajar untuk diunggah; bila perlu lebih kecil, render ulang dengan `--crf=22`.
+6. Butir sebelumnya tetap berlaku: musik/SFX berlisensi untuk keempat platform (video masih tanpa audio), kepanjangan PPAT tidak ditampilkan, siapa yang mengajukan pendaftaran, kebaruan syarat (Buku Pintar 2010) dan persyaratan umum, pesan "tanpa calo", tanggal tayang, uji tonton di ponsel dengan UI platform menyala.
+
+Tidak ada unggahan, penjadwalan, atau commit yang dilakukan.

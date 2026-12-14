@@ -34,3 +34,9 @@
 - Tidak ada unggahan atau penjadwalan yang dilakukan.
 
 **Status paket:** **siap ditinjau** — belum siap unggah karena 7 butir PERLU DICEK belum dikonfirmasi, desain belum diperiksa, dan persetujuan tayang belum ada.
+
+## Status desain (diperbarui koordinator setelah desain.md selesai)
+- [ ] Desain kerja: **B** `DAHdrMWlNPA` (1080×1350) — https://www.canva.com/d/rOuU3wPAq4goyyS ; acuan tampilan: **A** `DAHdrPw8mUo` (1080×1440, ukuran salah) — https://www.canva.com/d/592NvjmOoTqvPG5 ; desain **C** `DAHdrCko-dU` jangan dipakai.
+- [ ] Logo & warna — BELUM LOLOS: hapus logo/judul samar hasil AI di latar slide 2, 5, 8; ganti warna utama ke #1800AD (latar slide 1, judul & angka slide 7).
+- [ ] Ukuran 1080×1350 — BELUM LOLOS sepenuhnya: rapikan tumpang tindih slide 3, 4, 6, 7 di desain B mengacu desain A.
+- [x] Isi teks sama dengan naskah; dokumen berlabel CONTOH; tanpa wajah/data pribadi (dicek desainer).
